@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-11-29",
+    "headline": "The garage gets its own ceiling, and the dot-com and ChatGBT ceilings get ribs",
+    "items": [
+      {
+        "area": "Art",
+        "title": "A plywood ceiling in the garage",
+        "body": "In first-person views (See as and Walk), the garage has its own ceiling in every era: plywood on exposed rafters, with a door opener rail over the garage door. The lamps hang where the garage lights are, as bare bulbs up to the end of the dot-com bust and a hung shop light after. The ceiling never shows in the overhead view.",
+        "refs": [
+          "#1966"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-29/garage-ceiling-bulbs.webp",
+            "kind": "image",
+            "caption": "Bare bulbs and the door opener on plywood and rafters"
+          },
+          {
+            "src": "media/2026-11-29/garage-ceiling-shop-light.webp",
+            "kind": "image",
+            "caption": "The ChatGBT-era garage, lit by hung shop lights"
+          }
+        ]
+      },
+      {
+        "area": "Art",
+        "title": "Ribbed ceilings in the dot-com and ChatGBT offices",
+        "body": "The dot-com office's metal deck gains ribs. The ChatGBT ceiling becomes a black ribbed deck with silver spiral ducts and cool strip lights in dark housings. In every era, ducts, beams, light strips and the ceiling grid now stop short of columns and tall furniture, and a pendant over a tall item hangs shorter or is left out. On Low the ribs, grid, ducts and beams are still left out, but the lights now keep their cords.",
+        "refs": [
+          "#1966"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-29/dotcom-ceiling.webp",
+            "kind": "image",
+            "caption": "The dot-com office deck with its new ribs"
+          },
+          {
+            "src": "media/2026-11-29/chatgbt-ceiling.webp",
+            "kind": "image",
+            "caption": "The ChatGBT office: black ribbed deck, silver ducts, strip lights"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-10-09",
     "headline": "Squad chips in the project pickers, a boombox for the office, WASD pans the camera, and each era gets its own deal sound and ceiling",
     "items": [
