@@ -32,7 +32,7 @@ The file is a JSON array. One object per day:
 
 - Gameplay changes first: what a player does, sees or decides differently. Then new objects and art. Then one `Fixes` item that groups the small fixes in a few sentences. Tooling, CI, tests, refactors and docs never get an item of their own: leave them out unless a player felt the result, and then describe what the player felt.
 - 3 to 8 items for a busy day, 1 to 3 for a quiet one. A day with nothing a player saw (including a day of only tooling) gets one item, area `Behind the scenes`, titled "Nothing new to see", with a sentence or two saying so plainly.
-- A day is a calendar day in US/Pacific. Draft from `node scripts/tools/day-changes.mjs <day> --tz US/Pacific` in the game repo, so the same PR never lands on two days.
+- A day is a UTC calendar day, taken from each PR's merge time. Draft from `node scripts/tools/day-changes.mjs <day> --tz UTC` in the game repo, so the same PR never lands on two days.
 - If something added on the day was removed or replaced the same day, describe the end state. If it was reverted later, still describe it as it was that day.
 
 ## Voice
