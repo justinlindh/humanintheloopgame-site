@@ -1,12 +1,12 @@
 [
   {
     "date": "2026-11-30",
-    "headline": "Yak keeps the important posts moving, walkers route round the office robot, and the game over card fits small screens",
+    "headline": "Yak keeps the important posts moving, walkers stop taking long detours round the office robot, and the game over card fits short screens",
     "items": [
       {
         "area": "Pacing",
         "title": "Yak's quiet gap only holds flavour posts",
-        "body": "Important posts and replies to your own posts now show as soon as the post before them has been read, instead of waiting out the quiet gap. With the quiet-Yak switch on, only flavour posts keep 20 seconds between each other. Ordinary posts wait at most 30 seconds of game time (7.5 real seconds at 4x speed), and queued outage chatter is dropped once that outage ends.",
+        "body": "Important posts and replies to your own posts now show as soon as the post before them has been read, instead of waiting out the quiet gap. With the quiet-Yak switch on, only flavour posts keep 20 seconds between each other.",
         "refs": [
           "#1978"
         ],
@@ -24,12 +24,19 @@
         "body": "In Walk and See as, a decision, letter, launch, announcement or game over card now shows over the view. The mouse lock is released so you can click it, the card's own keys answer it, and Exit still works. You stay in the mode afterwards. While a mode is on, the hidden HUD and the overhead camera ignore the keys: Esc leaves, and WASD and the arrows walk. Clicking anywhere on the view takes the mouse back.",
         "refs": [
           "#1991"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-30/1991-card-over-walk.webp",
+            "kind": "image",
+            "caption": "A decision card over the Walk view"
+          }
         ]
       },
       {
         "area": "People",
-        "title": "Walkers route round the office robot and keep their heads clear",
-        "body": "People walking across the office now go round the office robot while it stands on the floor. If it rolls past them, they step round it and take the straight way again once it has moved off. The coffee drinker's step-out spot now needs 35 cm clear of all furniture, so it moves nearer the machine when a water cooler stands in front of it. In tight corridors, walkers keep their heads clear of chair backs and the cooler, and someone who stops to chat or respond to an outage keeps room for their head. A sipper's mug now shows once their arm is out.",
+        "title": "No more long detours round the office robot, and fewer heads in the furniture",
+        "body": "People walking across the office no longer take long detours round the office robot while it drives past; if the two meet, they step round it. Routes still go round a robot that is standing still, and once it moves off the walker now turns onto the straight way. In narrow gaps, walkers keep to the middle and stay off the window sills. A coffee drinker's step-out spot needs 35 cm clear of all furniture, so it moves nearer the machine when a water cooler stands in front of it. A party cheerer stands behind their chair only where there is room and otherwise cheers from the seat, outage responders no longer lean into the lead's chair, and people running to the servers or walking over to talk stop with room for their heads. A sipper's mug now shows once their arm is out.",
         "refs": [
           "#2007",
           "#1995",
@@ -44,6 +51,13 @@
         "refs": [
           "#1993",
           "#1998"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-30/1998-game-over-short-window.webp",
+            "kind": "image",
+            "caption": "A 1024 x 640 window: the stats beside the epilogue and share card"
+          }
         ]
       },
       {
@@ -52,6 +66,13 @@
         "body": "The garage's bare bulbs now hang from a short, thin pull chain with a bead at the end, which reads as a chain from below. Strip lights in the ChatGBT and Agents offices that a column or tall furniture cuts to under half a metre are left out, so no hanger dangles past a stub.",
         "refs": [
           "#1979"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-30/1979-garage-pull-chain.webp",
+            "kind": "image",
+            "caption": "A garage bulb with its pull chain and bead, seen from below"
+          }
         ]
       },
       {
@@ -61,6 +82,13 @@
         "refs": [
           "#1986",
           "#2013"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-30/2013-low-first-person.webp",
+            "kind": "image",
+            "caption": "HQ in first person on Low, with the far strip lights still lit"
+          }
         ]
       },
       {
@@ -69,15 +97,34 @@
         "body": "The caricature portrait now frames the winner's whole head. The chin and shoulders no longer get cut off at the bottom edge, and the gold frame hangs clear of the posters on the same wall.",
         "refs": [
           "#1999"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-30/1999-caricature-frame.webp",
+            "kind": "image",
+            "caption": "The winner's caricature, whole head in frame, beside the posters"
+          }
         ]
       },
       {
         "area": "Fixes",
         "title": "Phone settings and automation rows",
-        "body": "On a phone, Settings toggles stay beside their labels instead of dropping onto their own line. On a portrait phone, the Automation panel stacks each row so all five levels show, each 44 px tall and full width, followed by the model picker and readouts. Larger screens keep their layouts.",
+        "body": "On a phone, Settings toggles stay beside their labels instead of dropping onto their own line. On a portrait phone, the Automation panel stacks each row so the five levels sit across the full width, each 44 px tall, followed by the model picker and readouts. Larger screens keep their layouts.",
         "refs": [
           "#2017",
           "#2019"
+        ],
+        "media": [
+          {
+            "src": "media/2026-11-30/2017-phone-settings-toggles.webp",
+            "kind": "image",
+            "caption": "Settings on a phone: each toggle beside its label"
+          },
+          {
+            "src": "media/2026-11-30/2019-phone-automation-levels.webp",
+            "kind": "image",
+            "caption": "Automation on a portrait phone: all five levels in a row"
+          }
         ]
       }
     ]
