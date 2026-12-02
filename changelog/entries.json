@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-01",
+    "headline": "Staff play Throughput at their desks, NEEDS YOU warns about cash and upkeep, and a long quiet stretch now brings a card",
+    "items": [
+      {
+        "area": "Office",
+        "title": "Staff play Throughput at their desks",
+        "body": "Now and then an idle, coasting or burnt-out person plays Throughput, an original top-down factory game, on their monitor. Miners feed belts into crates while a per-minute count climbs. A burnt-out player just stares, and after 4 seconds the line backs up and the count drains to 0/min. A founder walking within 2 tiles catches them and the screen cuts back to work. Sessions run 20 to 40 seconds and come about every 3 minutes on average, with none for 5 minutes after one ends. Coasting staff also talk about it: \"Throughput at 900 a minute. Then I fed a belt into itself.\"",
+        "refs": [
+          "#2063",
+          "#2074"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-01/2074-screen-play.webp",
+            "kind": "image",
+            "caption": "Throughput game with miners feeding belts into crates, 252 per minute"
+          },
+          {
+            "src": "media/2026-12-01/2074-screen-stare.webp",
+            "kind": "image",
+            "caption": "Throughput line backed up with the count drained to 0 per minute"
+          },
+          {
+            "src": "media/2026-12-01/2074-play-z3.webp",
+            "kind": "image",
+            "caption": "Staff member plays Throughput at their desk while a founder walks nearby"
+          }
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "NEEDS YOU warns about cash, runway and upkeep",
+        "body": "The NEEDS YOU list now shows business trouble before it bites. Cash below zero counts down, like \"5 weeks in the red left\", and a short runway shows once you have eight weeks or fewer; both are red rows that open Reports. \"Nobody is on maintenance\" opens Staff, and a product under 40 health that earns at least a tenth of revenue gets listed, folded into \"N products failing\" when several are. The new-product team picker shows what each person is doing and warns when the picks would leave no engineer on maintenance.",
+        "refs": [
+          "#2041",
+          "#2053",
+          "#2067"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-01/2067-picker-team.webp",
+            "kind": "image",
+            "caption": "Team picker showing what each person does, with a no-maintenance warning"
+          }
+        ]
+      },
+      {
+        "area": "Pacing",
+        "title": "A long quiet stretch brings a card",
+        "body": "After a long stretch with nothing to answer, the next quiet event comes as a card instead of waiting on a random roll, so a long quiet gap can't drag on. Emergencies that come one after another are spaced out. Raises and craft project starts now come to you as calls rather than being settled on their own. A queued ask that expires before you see it resolves to its default with one neutral line in #general, and no longer blames you.",
+        "refs": [
+          "#2042",
+          "#2052",
+          "#2061",
+          "#2071",
+          "#2072"
+        ]
+      },
+      {
+        "area": "Decisions",
+        "title": "Security attacks take turns, and CEO phishing waits for Classic",
+        "body": "An attack that gets through doesn't come back for two years while another kind is still open, so the kinds take turns. Credential stuffing: force password resets for brand +1 and 3% fewer customers, or patch it quietly for a 40% chance of brand -6. Supply chain: audit every dependency for $15K and clear 3 tech debt, or remove it and move on for a 50% chance of brand -5 and 3 new tech debt. Data exfiltration: disclose it for $10K and 3 brand, or say nothing for a 50% chance of losing $30K and 12 brand. CEO phishing waits for Classic, so pre-internet, dot-com and Web 2.0 companies never draw it.",
+        "refs": [
+          "#2052",
+          "#2069"
+        ]
+      },
+      {
+        "area": "Eras",
+        "title": "Boxed launches skip the cards, and sales get toasts",
+        "body": "A boxed launch no longer queues a gold-master or first-order card. If nobody orders, the team orders the smallest batch, 100 copies, two weeks after launch or four weeks into a sell-out, and #general says so. The \"Verify every gold master\" policy decides each pre-internet boxed release: on, it costs $2K and gives up the $3K deadline bonus, but adds 5 reliability and maximum health and avoids 3 tech debt; off, you take the $3K bonus and the 3 tech debt. Four weeks after first delivery the retailer pulls unsold stock and charges 20% of its manufacturing cost, capped at $8K. A week that adds $1K a month or more, or a product's first deal, toasts the seller, the customer and the product, and boxed sales read \"Retail moved N copies\".",
+        "refs": [
+          "#2071",
+          "#2082"
+        ]
+      },
+      {
+        "area": "People",
+        "title": "Faces react to what happens",
+        "body": "Seven more expressions join the face set, including worried, relieved, proud and sheepish. Events now set them, usually with an emote: the seller's face lights up on a company's first deal and goes smug on a later big one, hires walk in delighted, and when someone is fired the people nearest look at them, shocked. Outage responders panic for a few seconds, then grit their teeth until the all-clear. A leaver who moves on, gets poached or is exposed gets a farewell moment, and clicking someone turns them to face you.",
+        "refs": [
+          "#2038",
+          "#2058"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-01/2038-first-person-full-frame-eyeroll.webp",
+            "kind": "image",
+            "caption": "A coworker turns to face you with a flat, unimpressed look"
+          }
+        ]
+      },
+      {
+        "area": "Art",
+        "title": "Earned packs and the rival dartboard",
+        "body": "In a company founded with an earned pack, the office picks up its decor. Incident Room hangs the ransomware skull beside the Network Operations Center, a monitoring wall or a server rack, reading \"PAY UP\" with \"PAID: $0\" in marker. Rival Trophies puts a brass \"WE OUTLASTED\" plaque on the back wall once the rival dies or is bought, and moves the dartboard into the trophy case. Throwback, in eras that don't wear it, gives every third desk a CRT and dresses one in four people in an early era's look, and each earned pack shows as a gold medallion on the trophy case. The rival dartboard, with the rival's logo as its bullseye, now hangs clear of the era's wall signs.",
+        "refs": [
+          "#2081",
+          "#2087"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-01/2081-trophy-l1.webp",
+            "kind": "image",
+            "caption": "Brass We Outlasted plaque on the wall above the trophy case"
+          }
+        ]
+      },
+      {
+        "area": "Fixes",
+        "title": "Smaller fixes",
+        "body": "Build no longer shows the inventory button in Classic companies, Staff up stops printing \"null\", and the cash warning no longer lingers after a bridge loan has fixed it. Reports axis labels no longer repeat, and placement bars spell out each effect in plain words, so a water cooler says it closes 2% of the gap to the group's expert. Product of the Year passes over last year's winner when another product scores 8 or more, and launch quotes stop repeating until every tone has been shown. Long hair no longer leaves a bare gap from behind, and pre-internet companies stop hearing about the web. Unlocked menus go on the right end of the toolbar so Staff and Reports stay put, a double click hires one person, Skip tour gets its own corner, and the frame rate now follows the display (72 a second on a 144 Hz screen) with a still office at about 30.",
+        "refs": [
+          "#2028",
+          "#2032",
+          "#2027",
+          "#2068",
+          "#2022",
+          "#2069",
+          "#2055",
+          "#2043",
+          "#2057"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "headline": "Yak keeps the important posts moving, walkers stop taking long detours round the office robot, and the game over card fits short screens",
     "items": [
