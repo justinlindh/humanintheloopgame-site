@@ -1,5 +1,156 @@
 [
   {
+    "date": "2026-12-02",
+    "headline": "A recruiter starts circling your seniors, earned theme packs carry into your next company, and boxed launches get their own order buttons",
+    "items": [
+      {
+        "area": "Decisions",
+        "title": "A recruiter is circling",
+        "body": "From week 26, a big incumbent offers one of your seniors a job with a 'Principal' title. Match the offer for +20% salary (their meaning +8, team meaning +2), wish them well and they leave for the incumbent, or make a small counter-offer for +8% salary (their meaning +1). Each senior gets this at most once, and at most once every 26 weeks. Because all three choices are a founder's call, with fewer asks the office takes the counter-offer, which adds $200 a week to payroll. Letting someone go plays the farewell.",
+        "refs": [
+          "#2127",
+          "#2129"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-02/decision-poached_by_bigco.webp",
+            "kind": "image",
+            "caption": "Recruiter decision card offering match, wish well or small counter-offer"
+          }
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "Theme packs at founding, and three to earn",
+        "body": "The Company step at founding has a Theme packs row. Cubicle Classics and Incubator Season start on, and you can switch either off, so a company can skip the banner and the kielbasa. Three packs unlock for your later companies when a run earns their feat: Throwback for shipping a boxed product from a pre-internet start and reaching Dot-com, Incident Room for restoring from backups after a ransomware breach instead of paying, and Rival Trophies for being there when the rival shuts down or sells. Each unlock shows an 'Unlocked for your next company' toast and plays a short rising sting, and Settings > Unlocks > Reset unlocks locks them again.",
+        "refs": [
+          "#2101",
+          "#2114",
+          "#2116",
+          "#2080"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-02/2114-toast.webp",
+            "kind": "image",
+            "caption": "Toast reading Unlocked for your next company: Rival Trophies"
+          },
+          {
+            "src": "media/2026-12-02/2114-s-founding.webp",
+            "kind": "image",
+            "caption": "Theme packs on the Company step, two on and three locked"
+          }
+        ]
+      },
+      {
+        "area": "Eras",
+        "title": "Boxed launches let you order the batch",
+        "body": "A boxed launch with nothing on order shows Order 100, 500 or 1,000 on its launch card in place of Nice!, each with its cost and two weeks to arrive. Let the team order leaves it to the fallback: the team orders 100 two weeks after launch, or four weeks into a sell-out, and #general says so. A sold-out product shows up in NEEDS YOU with the three order buttons, the top bar shows Boxes $X/wk beside Cash, and product cards show stock, Sold out, or copies on the way. An outage on a boxed product reads 'ships infected disks' or 'is broken on customers' machines', its clock says recall, and the all-clear says the disks are back on shelves.",
+        "refs": [
+          "#2099",
+          "#2159",
+          "#2161",
+          "#2162"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-02/2162-f-2-ops-desktop.webp",
+            "kind": "image",
+            "caption": "Outage card reading ships infected disks with a 2w recall clock"
+          },
+          {
+            "src": "media/2026-12-02/2162-c4-tray-desktop.webp",
+            "kind": "image",
+            "caption": "Outage card reading NotesWorks is broken on customers' machines"
+          }
+        ]
+      },
+      {
+        "area": "Eras",
+        "title": "The 1990 start asks its own questions",
+        "body": "Four market questions only the pre-internet chapter asks can come once a company of just its founders has a product out, each at most every 26 to 30 weeks, and skipping any of them costs nothing. Pre-internet scores get a multiplier of 0.7, up from 0.67, to land near 95% of a Classic run. Pre-internet, dot-com and Web 2.0 also get period wording: the rival's launch has a fog machine instead of a drone shot, and a supply chain compromise arrives on a borrowed shareware disk.",
+        "refs": [
+          "#2130",
+          "#2107",
+          "#2156"
+        ]
+      },
+      {
+        "area": "Economy",
+        "title": "Money due later shows up early",
+        "body": "The bridge loan's $72K repayment now counts against your runway from the day you take the loan, so NEEDS YOU and the CFO warn before it lands. The Active effects card lists up to three pending payments at the top, with the due date, and a toast reads 'Bridge loan repayment: -$72,000.' when it lands. Each effect row names the event that caused it and opens to explain each part in a sentence. Tapping cash opens a Money card with a 'Where a week of cash goes' block: subscriptions and box sales coming in, salaries, rent and model costs going out, biggest first.",
+        "refs": [
+          "#2158",
+          "#2163",
+          "#2165",
+          "#2093",
+          "#2135"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-02/2163-crop-desktop.webp",
+            "kind": "image",
+            "caption": "Active effects card showing the $72K bridge loan due in 26 weeks"
+          }
+        ]
+      },
+      {
+        "area": "Company",
+        "title": "Launch cards arrive as the launch lands",
+        "body": "A launch card now opens the moment the launch lands instead of after the quiet that other cards wait out. An update that reviews below the version before it says so and gives the main reason, like 'ClipNet v2 shipped. Reviews average 6.6, down from 7.8: one junior on it.' The reason is whatever pulled the reviews down most: the team (one junior, an all-junior team, a team light on skill), a stat left starved, or a poor fit for its category. The launch card and the shipped bubble over the team show the drop too.",
+        "refs": [
+          "#2133",
+          "#2173",
+          "#2177"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-02/2177-crop-drop.webp",
+            "kind": "image",
+            "caption": "Launch card showing reviews down from 7.8: one junior on it"
+          }
+        ]
+      },
+      {
+        "area": "Art",
+        "title": "The office window shows the street by day and night",
+        "body": "The office window now shows the street outside at every stage. The garage looks out on houses behind a picket fence, with a tree, a streetlight and the era's data centre lot behind them, while the Office Floor and HQ look out on a skyline, HQ behind its campus trees. The day runs in real time: the sky shifts, and at night the street goes dark so the lit windows and the streetlight stand out. Low drops the tree, the streetlight and the campus trees.",
+        "refs": [
+          "#2138",
+          "#2139"
+        ]
+      },
+      {
+        "area": "Fixes",
+        "title": "Smaller fixes",
+        "body": "Low quality never passes 60 frames a second, and it now paces evenly on 75, 90 and 144 Hz screens instead of judder, with a still Low office at 25 a second on 75 Hz. Warning toasts sit at the top of the stack, and a greyed Office move button lists every missing requirement, like 'Needs 6 people' and 'Not enough cash'. Walkers keep a head's room past furniture, mentors and standers keep clear of desks, and the deal bell hangs from the wrist. 'Survive an incident' now pays only for an incident you saw or handled, and the 1990 cd-rom choice waits for your answer instead of taking its default unseen. The New Product grid in early eras shows only what is open now, with locked tiles saying 'With The Dot-com Boom', and the breach score row reads 'Attacks that got through'. Caricatures no longer show the warm-up probe, box price headers read 'price per box', and a long company name fits inside the Continue button on the title screen.",
+        "refs": [
+          "#2090",
+          "#2091",
+          "#2095",
+          "#2098",
+          "#2122",
+          "#2140",
+          "#2150",
+          "#2170",
+          "#2171",
+          "#2174",
+          "#2104",
+          "#2175",
+          "#2136",
+          "#2155"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-02/2170-crop-gate.webp",
+            "kind": "image",
+            "caption": "Greyed Move to Office Floor button listing what's still missing"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "headline": "Staff play Throughput at their desks, NEEDS YOU warns about cash and upkeep, and a long quiet stretch now brings a card",
     "items": [
