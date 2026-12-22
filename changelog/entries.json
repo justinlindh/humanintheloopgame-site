@@ -932,19 +932,19 @@
         ],
         "media": [
           {
-            "src": "media/era-starts.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/era-still-dotcom.webp",
             "kind": "image",
-            "caption": "A dot-com and a pre-internet start, next to Classic"
+            "caption": "A dot-com start, with its billboard and wall chart."
           },
           {
-            "src": "media/era-people.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/era-still-preinternet.webp",
+            "kind": "image",
+            "caption": "A pre-internet start, with its billboard and payphone."
+          },
+          {
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/site-still-era-people.webp",
             "kind": "image",
             "caption": "Staff in period clothes"
-          },
-          {
-            "src": "media/era-objects.png",
-            "kind": "image",
-            "caption": "All 28 era objects"
           }
         ]
       },
@@ -956,8 +956,7 @@
           "#1457",
           "#1455",
           "#1460"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Company",
@@ -984,8 +983,7 @@
           "#1410",
           "#1413",
           "#1420"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Moments",
@@ -994,8 +992,7 @@
         "refs": [
           "#1485",
           "#1531"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Moments",
@@ -1004,8 +1001,7 @@
         "refs": [
           "#1543",
           "#1545"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Moments",
@@ -1014,8 +1010,7 @@
         "refs": [
           "#1463",
           "#1471"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1026,11 +1021,6 @@
           "#1548"
         ],
         "media": [
-          {
-            "src": "media/props.webp",
-            "kind": "image",
-            "caption": "All six at the closest zoom"
-          },
           {
             "src": "media/softwear.webp",
             "kind": "image",
@@ -1044,8 +1034,7 @@
         "body": "The hearing summons is a fat red envelope with a gold seal, and its reader holds it up so you can see it. When the coffee machine dies, the fumes now rise from the espresso machine instead of an empty corner, and the smoke lingers while the staff fan it away.",
         "refs": [
           "#1476"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "People",
@@ -1056,8 +1045,7 @@
           "#1491",
           "#1500",
           "#1528"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Sound",
@@ -1066,8 +1054,7 @@
         "refs": [
           "#1537",
           "#1535"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Fixes",
@@ -1076,8 +1063,7 @@
         "refs": [
           "#1477",
           "#1496"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Economy",
@@ -1085,8 +1071,7 @@
         "body": "The pre-internet start was scoring about 8 percent above its intended share of a Classic run, so its score factor dropped from 0.72 to 0.67. It now lands at 0.955 of Classic against a target of 0.95, and the other seven starts were left alone. Its exit bar stays at 1.3 times Classic's.",
         "refs": [
           "#1551"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Behind the scenes",
@@ -1097,8 +1082,7 @@
           "#1553",
           "#1557",
           "#1560"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1106,29 +1090,19 @@
         "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
         "media": [
           {
-            "src": "media/2026-10-05/eras-on-by-default.webp",
-            "kind": "image",
-            "caption": "Era starts are on by default: a dot-com and a pre-internet office, each with its period props."
-          },
-          {
-            "src": "media/2026-10-05/era-clothes.webp",
-            "kind": "image",
-            "caption": "Period clothes for staff in each era start."
-          },
-          {
             "src": "media/2026-10-05/party-cheer.webp",
             "kind": "image",
-            "caption": "Company party, before and after: seated staff now stand behind their chairs and cheer at the camera under a bigger banner."
+            "caption": "Company party: seated staff stand behind their chairs and cheer under confetti."
           },
           {
-            "src": "media/2026-10-05/boombox.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-boombox.webp",
             "kind": "image",
-            "caption": "The boombox: a boombox on a crate in the Garage, on a cabinet on the Office Floor, a record console at HQ."
+            "caption": "The boombox at HQ: a record console with a turntable."
           },
           {
             "src": "media/2026-10-05/boombox-in-office.webp",
             "kind": "image",
-            "caption": "The boombox in the office, with music notes while it plays."
+            "caption": "The boombox on its crate in the Garage, playing."
           },
           {
             "src": "media/2026-10-05/boombox-hq-close.webp",
@@ -1138,37 +1112,37 @@
           {
             "src": "media/2026-10-05/boombox-taste.webp",
             "kind": "image",
-            "caption": "Staff react to the station: a note with a heart, or a struck-through note."
+            "caption": "A note with a heart: someone likes the station."
           },
           {
             "src": "media/2026-10-05/props-sticky_notes.webp",
             "kind": "image",
-            "caption": "Decision prop, before and after: the sticky notes get a memo board covered in notes."
+            "caption": "The sticky notes get a memo board covered in notes."
           },
           {
             "src": "media/2026-10-05/props-mug_pile.webp",
             "kind": "image",
-            "caption": "Decision prop, before and after: the founder's mug pile is a row of mugs with a leaning tower on top."
+            "caption": "The founder’s mug pile is a row of mugs with a leaning tower on top."
           },
           {
             "src": "media/2026-10-05/props-binder.webp",
             "kind": "image",
-            "caption": "Decision prop, before and after: three ring binders labelled POLICY, POLICY and FINAL."
+            "caption": "Three ring binders labelled POLICY, POLICY and FINAL."
           },
           {
             "src": "media/2026-10-05/props-gift_cards.webp",
             "kind": "image",
-            "caption": "Decision prop, before and after: a fan of gift cards in a stand, each with a big $."
+            "caption": "A fan of gift cards in a stand, each with a big $."
           },
           {
             "src": "media/2026-10-05/props-old_sign.webp",
             "kind": "image",
-            "caption": "Decision prop, before and after: the alumni reunion's old logo sign, twice the size."
+            "caption": "The alumni reunion’s old logo sign, twice the size."
           },
           {
             "src": "media/2026-10-05/props-mug_typo.webp",
             "kind": "image",
-            "caption": "Decision prop, before and after: the SOFTWEAR mug reads SOFT / WEAR with the typo in red."
+            "caption": "The SOFTWEAR mug reads SOFT / WEAR with the typo in red."
           }
         ]
       }
@@ -1225,8 +1199,7 @@
           "#1356",
           "#1357",
           "#1363"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Interface",
@@ -1234,8 +1207,7 @@
         "body": "The end screen now shows a run card with the company name and logo, route or era, years survived, ending, final score and three highlight stats. \"Save as image\" downloads a PNG named for the company, and \"Copy image\" puts it on the clipboard. It is built in the browser and nothing is uploaded.",
         "refs": [
           "#1390"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1245,8 +1217,7 @@
           "#1308",
           "#1323",
           "#1314"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Office",
@@ -1272,8 +1243,7 @@
           "#1296",
           "#1369",
           "#1349"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1281,14 +1251,14 @@
         "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
         "media": [
           {
-            "src": "media/2026-10-04/disk_duplicator.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-disk_duplicator.webp",
             "kind": "image",
-            "caption": "Disk duplicator, three levels: the pre-internet era's way to ship software."
+            "caption": "Disk duplicator: the pre-internet era’s way to ship software."
           },
           {
-            "src": "media/2026-10-04/retail_shelf.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-retail_shelf.webp",
             "kind": "image",
-            "caption": "Retail shelf, three levels: your boxed product in the shops."
+            "caption": "Retail shelf: your boxed product in the shops."
           },
           {
             "src": "media/2026-10-04/era_datacentre.webp",
@@ -1321,9 +1291,9 @@
             "caption": "Street life: hire scooters on the pavement."
           },
           {
-            "src": "media/2026-10-04/dotcom_banner.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-dotcom_banner.webp",
             "kind": "image",
-            "caption": "Dot-com banner, three levels: the era's launch-party banner."
+            "caption": "Dot-com banner: the era’s launch-party banner."
           },
           {
             "src": "media/2026-10-04/era_datacentre_plot.webp",
@@ -1392,8 +1362,7 @@
         "refs": [
           "#1240",
           "#1268"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Eras",
@@ -1402,8 +1371,7 @@
         "refs": [
           "#1241",
           "#1274"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Eras",
@@ -1411,8 +1379,7 @@
         "body": "In era careers, how hard the market is now follows the calendar, while company costs follow how old your company is. Rival clones, review expectations, project size, market size and the talent pool all track the year, so an era start meets the market of its own time and better hires arrive as the market gets harder. Incident bills, tenure, cooldowns and salaries stay on company age. In a Classic career the two clocks are the same, so nothing changes there.",
         "refs": [
           "#1274"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Eras",
@@ -1421,8 +1388,7 @@
         "refs": [
           "#1289",
           "#1290"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Game speed",
@@ -1430,8 +1396,7 @@
         "body": "Game time now follows the wall clock at any frame rate, so a machine drawing fewer than four frames a second no longer plays fewer weeks than a fast one. Coming back to a hidden browser tab restarts the clock instead of replaying the time you were away.",
         "refs": [
           "#1230"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Interface",
@@ -1463,8 +1428,7 @@
           "#1267",
           "#1278",
           "#1280"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1498,8 +1462,7 @@
           "#1231",
           "#1218",
           "#1247"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1652,8 +1615,7 @@
           "#1085",
           "#1025",
           "#1060"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Decisions",
@@ -1662,8 +1624,7 @@
         "refs": [
           "#1073",
           "#1076"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Yak",
@@ -1673,8 +1634,7 @@
           "#1017",
           "#1024",
           "#1056"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Fixes",
@@ -1685,8 +1645,7 @@
           "#1134",
           "#1201",
           "#1095"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1694,9 +1653,9 @@
         "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
         "media": [
           {
-            "src": "media/2026-09-29/office_robot.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-office_robot.webp",
             "kind": "image",
-            "caption": "Office robot dock, three levels: the charging pad the coffee robot parks on."
+            "caption": "Office robot dock: where the coffee robot parks."
           },
           {
             "src": "media/2026-09-29/robot.webp",
@@ -1735,8 +1694,7 @@
           "#820",
           "#870",
           "#887"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Economy",
@@ -1746,8 +1704,7 @@
           "#950",
           "#954",
           "#960"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "People",
@@ -1776,8 +1733,7 @@
           "#989",
           "#986",
           "#991"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Office",
@@ -1808,8 +1764,7 @@
           "#948",
           "#902",
           "#776"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Yak",
@@ -1850,8 +1805,7 @@
           "#913",
           "#841",
           "#843"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -1859,9 +1813,9 @@
         "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
         "media": [
           {
-            "src": "media/2026-09-28/noc.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-noc.webp",
             "kind": "image",
-            "caption": "Network operations centre, three levels: a TV on a cart, a curved console under a video wall, then a full ops room."
+            "caption": "Network operations centre: a console under a video wall."
           }
         ]
       }
@@ -1877,8 +1831,7 @@
         "body": "Standups now play a complete five-line exchange in order, even when only two people are able to speak. Remote, absent and quiet colleagues stay out of the speaking parts. There are 21 short exchanges about projects, outages, oversight and ordinary work, with some memory so the same one doesn't repeat right away. If an outage clears mid-meeting, the conversation notices and moves on instead of still saying the product is down.",
         "refs": [
           "#746"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Office",
@@ -1886,8 +1839,7 @@
         "body": "When someone stops to greet the office dog or cat, the pet now stays clear of the person while both turn. The pet takes a short step toward them, gets the full head scratch, then everyone goes back to walking. This also covers close spacing and pets arriving from odd angles.",
         "refs": [
           "#749"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Fixes",
@@ -1896,8 +1848,7 @@
         "refs": [
           "#765",
           "#791"
-        ],
-        "media": []
+        ]
       }
     ]
   },
@@ -1911,8 +1862,7 @@
         "body": "Two new decisions, each coming up at most once a run. Early on in the garage (weeks 8 to 60), a would-be mentor offers free rent in his house for ten percent of the company. Moving in gives you $12K now and the final score gives up 10%, and a year later he shows up on a podcast calling himself your founder; keeping the garage costs nothing, and countering at five percent is a coin flip on getting the $12K. Once the Agents era is on and a rival is still going, The Box shows up: the rival's aluminium cube that does less for four times the price. Building your own costs $40K and adds some tech debt, but raises hype on your newest product and puts a little cube on a senior's desk for 26 weeks. Staying software gives a point of brand, and another when The Box is recalled 30 weeks later; mocking it is a gamble on brand.",
         "refs": [
           "#698"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Decisions",
@@ -1936,8 +1886,7 @@
         "body": "A new product launch or an unlock card now counts as a pausing moment, the same as a decision, so the game waits three weeks before raising the next decision. Random events that land inside that pause are held, up to two, and spent once the gap clears, so events do not thin out. Incidents and cyber attacks still interrupt right away. Version updates do not count, because that left decisions waiting too often.",
         "refs": [
           "#647"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Yak",
@@ -1975,8 +1924,7 @@
           "#640",
           "#727",
           "#740"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Moments",
@@ -1988,8 +1936,7 @@
           "#735",
           "#667",
           "#724"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Office",
@@ -2017,8 +1964,7 @@
           "#733",
           "#702",
           "#695"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Interface",
@@ -2028,8 +1974,7 @@
           "#737",
           "#687",
           "#686"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Fixes",
@@ -2039,8 +1984,7 @@
           "#662",
           "#709",
           "#715"
-        ],
-        "media": []
+        ]
       }
     ]
   },
@@ -2083,8 +2027,7 @@
           "#616",
           "#664",
           "#625"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Moments",
@@ -2096,8 +2039,7 @@
           "#389",
           "#487",
           "#535"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Decisions",
@@ -2110,8 +2052,7 @@
           "#512",
           "#375",
           "#529"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Yak",
@@ -2154,8 +2095,7 @@
           "#332",
           "#498",
           "#474"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "People",
@@ -2168,8 +2108,7 @@
           "#568",
           "#357",
           "#376"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Economy",
@@ -2177,8 +2116,7 @@
         "body": "The acquisition offer is now a little rarer in the event roll (its weight went from 6 to 4.5), still needing year 10 and the offer MRR and brand. In bot runs over 200 seeds, the balanced bot's exit rate through acquisition fell from 64.5% to 61%, back inside its target band. It is a small change to how fast a good game ends.",
         "refs": [
           "#297"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Interface",
@@ -2196,8 +2134,7 @@
           "#629",
           "#633",
           "#355"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Touch",
@@ -2210,8 +2147,7 @@
           "#404",
           "#437",
           "#358"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Sound",
@@ -2225,8 +2161,7 @@
           "#535",
           "#460",
           "#497"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Art",
@@ -2268,8 +2203,7 @@
           "#258",
           "#493",
           "#411"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Behind the scenes",
@@ -2281,8 +2215,7 @@
           "#444",
           "#364",
           "#273"
-        ],
-        "media": []
+        ]
       }
     ]
   },
@@ -2298,8 +2231,7 @@
           "#28",
           "#109",
           "#100"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Moments",
@@ -2311,8 +2243,7 @@
           "#194",
           "#122",
           "#185"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Economy",
@@ -2326,8 +2257,7 @@
           "#129",
           "#142",
           "#118"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Decisions",
@@ -2335,8 +2265,7 @@
         "body": "The long stretches between eras now have one-time decisions. 45 weeks into Agents comes the agent bill: audit every agent (8 weeks of agent spend, and rogue risk drops 30% for a year), cap the spend (automation comes down to half), or say it is fine and get an invoice 26 weeks later for 20 weeks of spend, which you can pay or dispute as a gamble. 95 weeks into Agents, with a live rival, the rival raises a mega-round. Matching their offers raises salaries 8% and halves outside offers taken for 26 weeks, reminding people why they are here adds team meaning but invites more offers, and letting them try invites half again as many. From 130 weeks into Agents, once the first HQ expansion is open and affordable, the empty floor next door offers a chance to knock through at once. In Consolidation, the first small companies for sale come with an offer to buy the best-value one. Merging with a rival now costs $150K plus $60K per point of its strength.",
         "refs": [
           "#193"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Decisions",
@@ -2363,8 +2292,7 @@
         "body": "Meaning only shows from the ChatGBT era on; before that the interface shows mood and energy. About eight weeks into Agents, the company picks a mission: craft, people, trust or growth. Later decisions, like automating support, the AI-first mandate or investor headcount pressure, either keep faith with that mission or break it, and move Purpose. Purpose helps people recover and stay.",
         "refs": [
           "#28"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Interface",
@@ -2379,8 +2307,7 @@
           "#187",
           "#147",
           "#192"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Sound",
@@ -2392,8 +2319,7 @@
           "#92",
           "#232",
           "#171"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Office",
@@ -2406,8 +2332,7 @@
           "#91",
           "#210",
           "#119"
-        ],
-        "media": []
+        ]
       },
       {
         "area": "Fixes",
@@ -2418,8 +2343,7 @@
           "#167",
           "#105",
           "#81"
-        ],
-        "media": []
+        ]
       }
     ]
   },
@@ -2462,7 +2386,7 @@
             "caption": "Party balloons, for the office's celebrations."
           },
           {
-            "src": "media/2026-09-23/foosball.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-foosball.webp",
             "kind": "image",
             "caption": "Foosball table: two people play head to head, rods spinning."
           },
@@ -2472,7 +2396,7 @@
             "caption": "Kitchenette: the coffee corner people walk over to for a sip."
           },
           {
-            "src": "media/2026-09-23/ping_pong_table.webp",
+            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-ping_pong_table.webp",
             "kind": "image",
             "caption": "Ping pong table: a real volley, paddles picked up off the table."
           },
