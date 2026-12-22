@@ -1138,13 +1138,7 @@
             "src": "media/2026-10-05/props-old_sign.webp",
             "kind": "image",
             "caption": "The alumni reunion’s old logo sign, twice the size."
-          },
-          {
-            "src": "media/2026-10-05/props-mug_typo.webp",
-            "kind": "image",
-            "caption": "The SOFTWEAR mug reads SOFT / WEAR with the typo in red."
-          }
-        ]
+          }        ]
       }
     ]
   },
@@ -1522,7 +1516,7 @@
           {
             "src": "media/2026-09-30/era_web2_badge.webp",
             "kind": "image",
-            "caption": "Web 2.0 era: a 'Best viewed in Internet Explorer 6' badge."
+            "caption": "Web 2.0 era: a 'Best viewed in Internet Exploder 6' badge."
           },
           {
             "src": "media/2026-09-30/era_beta_billboard.webp",
