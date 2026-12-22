@@ -1087,7 +1087,7 @@
       {
         "area": "Art",
         "title": "New art, rendered clean",
-        "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
+        "body": "The new objects and looks from this day.",
         "media": [
           {
             "src": "media/2026-10-05/party-cheer.webp",
@@ -1248,13 +1248,8 @@
       {
         "area": "Art",
         "title": "New art, rendered clean",
-        "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
+        "body": "The new objects and looks from this day.",
         "media": [
-          {
-            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-disk_duplicator.webp",
-            "kind": "image",
-            "caption": "Disk duplicator: the pre-internet era’s way to ship software."
-          },
           {
             "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-retail_shelf.webp",
             "kind": "image",
@@ -1467,7 +1462,7 @@
       {
         "area": "Art",
         "title": "New art, rendered clean",
-        "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
+        "body": "The new objects and looks from this day.",
         "media": [
           {
             "src": "media/2026-09-30/era_lease_billboard.webp",
@@ -1650,13 +1645,8 @@
       {
         "area": "Art",
         "title": "New art, rendered clean",
-        "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
+        "body": "The new objects and looks from this day.",
         "media": [
-          {
-            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-office_robot.webp",
-            "kind": "image",
-            "caption": "Office robot dock: where the coffee robot parks."
-          },
           {
             "src": "media/2026-09-29/robot.webp",
             "kind": "image",
@@ -1810,7 +1800,7 @@
       {
         "area": "Art",
         "title": "New art, rendered clean",
-        "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
+        "body": "The network operations centre, up close.",
         "media": [
           {
             "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-noc.webp",
@@ -2378,7 +2368,7 @@
       {
         "area": "Art",
         "title": "New art, rendered clean",
-        "body": "The new objects and looks from this day, each on its own with a plain background. Things that come in levels show all three side by side.",
+        "body": "The new objects and looks from this day.",
         "media": [
           {
             "src": "media/2026-09-23/balloons.webp",
@@ -2386,7 +2376,7 @@
             "caption": "Party balloons, for the office's celebrations."
           },
           {
-            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-foosball.webp",
+            "src": "media/2026-09-23/foosball-match.webp",
             "kind": "image",
             "caption": "Foosball table: two people play head to head, rods spinning."
           },
@@ -2396,7 +2386,7 @@
             "caption": "Kitchenette: the coffee corner people walk over to for a sip."
           },
           {
-            "src": "https://raw.githubusercontent.com/justinlindh/human-in-the-loop/feature-media/office-ping_pong_table.webp",
+            "src": "media/2026-09-23/ping-pong-match.webp",
             "kind": "image",
             "caption": "Ping pong table: a real volley, paddles picked up off the table."
           },
