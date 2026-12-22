@@ -1024,7 +1024,7 @@
           {
             "src": "media/softwear.webp",
             "kind": "image",
-            "caption": "SOFTWEAR, before and after"
+            "caption": "The SOFTWEAR mug reads SOFT / WEAR with the typo in red."
           }
         ]
       },
@@ -1138,7 +1138,8 @@
             "src": "media/2026-10-05/props-old_sign.webp",
             "kind": "image",
             "caption": "The alumni reunion’s old logo sign, twice the size."
-          }        ]
+          }
+        ]
       }
     ]
   },
