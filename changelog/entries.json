@@ -1,33 +1,120 @@
 [
   {
     "date": "2026-12-22",
-    "headline": "The retailer clears only the boxes it can't sell, updates keep their score, and each office stands in a real place",
+    "headline": "Everyone at your company looks like themselves, every office stands in a real place, and the interface has a new look",
     "items": [
       {
-        "area": "Eras",
-        "title": "The retailer clears only the boxes it can't sell",
-        "body": "Four weeks after a boxed product's first delivery, the retailer used to pull every unsold box, even while the product was still selling. Now it keeps eight weeks of copies at the rate the product has sold since delivery, withdraws the rest, and charges 20% of their manufacturing cost, capped at $8K. A toast names the product, the copies and the bill, like 'The retailer cleared 556 unsold ClipNet boxes. Buyback $1,360.' If everything left will sell, nothing is withdrawn and nothing is said. Reports > Inventory shows a Withdrawn count beside units sold, and a product that lost its whole shelf without selling reads 'cleared by the retailer' rather than 'sold out'.",
+        "area": "People",
+        "title": "Staff look like themselves",
+        "body": "Every person now has a look of their own: eye shape and color, brows, freckles or a blush for some, facial hair for people with deeper voices, and their own height, glasses and hats. Bodies have bigger faces and shaped hair, and long hair, ponytails, braids and scarves trail behind people as they walk and swing when they stop (off on Low). People typing hold their chin up so their face shows, and the starting desks turn to face the camera, with a free seat that shows a face filled before one that doesn't. Each person can train once every 26 weeks, and the card says when they can go again, like 'Trained recently. Can go again in 12 weeks'.",
         "refs": [
-          "#2160",
-          "#2219"
+          "#2328",
+          "#2299",
+          "#2339",
+          "#2344",
+          "#2326",
+          "#2346",
+          "#2348"
         ],
         "media": [
           {
-            "src": "media/2026-12-22/2219-crop-needs.webp",
+            "src": "media/2026-12-22/2326-garage-after-crop.webp",
             "kind": "image",
-            "caption": "Needs You warns that the retailer cleared ClipNet, with reorder buttons"
+            "caption": "Six teammates, each with their own look, typing at their desks"
           },
           {
-            "src": "media/2026-12-22/2219-crop-inventory.webp",
+            "src": "media/2026-12-22/2348-crop-card.webp",
             "kind": "image",
-            "caption": "ClipNet's inventory shows 100 boxes withdrawn and the buyback bill"
+            "caption": "The training card says Uzma can go again in 26 weeks"
           }
+        ]
+      },
+      {
+        "area": "Art",
+        "title": "Real places outside, and a camera swoop",
+        "body": "Each office stands in a real place: the garage on a suburban street with a driveway and neighbors' gardens, the Office Floor on a square with a fountain and a kiosk, and HQ on a campus with a pond and the town behind. Cars, passers-by and a dog move past, the windows show that scenery tinted by the era, and at night the buildings light up window by window. The Office Floor's carpet gets a warm color for each era, tan before the internet, honey in Web 2.0, a rosy beige in Agents and clay in Plateau. For an office move and the printer smash, the camera leaves the overhead view, flies in close and comes back without a cut, and the clock stops while it plays.",
+        "refs": [
+          "#2220",
+          "#2336",
+          "#2392"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-22/2220-crop-floor-neighbours.webp",
+            "kind": "image",
+            "caption": "Neighboring buildings and a rooftop terrace beside the office floor"
+          },
+          {
+            "src": "media/2026-12-22/2220-crop-garage-garden.webp",
+            "kind": "image",
+            "caption": "A garden with a patio, grill and washing line beside the garage"
+          }
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "The whole game wears the design kit's look",
+        "body": "Words are set in Baloo 2 and figures in Barlow Semi Condensed, with the kit's colors in place of the old ones. Buttons are raised pieces: yellow for the one main action, red for danger, and the selected tab or speed sits sunk in mint with a ring. Panels and popups are cream in a green frame, Yak's in purple, an outage in red, and a question's title sits on a yellow plaque.",
+        "refs": [
+          "#2368",
+          "#2379",
+          "#2401"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-22/2401-crop-look.webp",
+            "kind": "image",
+            "caption": "The Staff panel in the new look, cream in a green frame with raised buttons"
+          }
+        ]
+      },
+      {
+        "area": "People",
+        "title": "Staff walk around each other and talk from their chairs",
+        "body": "People now see each other coming. Two walkers meeting head-on each step to their right, a walker eases around someone standing in the way, and in a tight squeeze both turn a shoulder and lean away. Pets make room for people and go around the office robot, which looks for a way around every 3 seconds instead of creeping through. Two founders chatting from their chairs now say the line sitting down, instead of getting up and walking around the desks. Anyone seated, using an item or part of a staged scene stays put.",
+        "refs": [
+          "#2205",
+          "#2214",
+          "#2224",
+          "#2244",
+          "#2365"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-22/2214-crop-pass.webp",
+            "kind": "image",
+            "caption": "Two people step around each other between the desks"
+          }
+        ]
+      },
+      {
+        "area": "Art",
+        "title": "New desks, and things that fall stay put",
+        "body": "Desks, chairs, plants and coffee gear have new models: honey desks with a gray mat, a drawer unit and tapered legs, swivel chairs with curved backs, and broad-leaved plants in banded pots. Things that break or scatter now fall and lie where they land: pieces of a smashed printer or screen stay for half a minute, confetti for about 24 seconds, and the papers, pens and mugs on the desks fly up when a new office lands. On Low or with reduced motion nothing is thrown.",
+        "refs": [
+          "#2355",
+          "#2310"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-22/2355-crop-desks.webp",
+            "kind": "image",
+            "caption": "The new desks with drawer units, curved chairs and leafy plants"
+          }
+        ]
+      },
+      {
+        "area": "Company",
+        "title": "Updates keep their score unless the work changed",
+        "body": "An update now starts from the last version's score and moves only by how much the work's quality changed. Built as well as the last version, it ships at the same score, and a weaker one drops by the gap in the work, not by the luck of the review draw. The launch card's reasons for a lower review now include 'mostly built by agents', for when automation did more than half the work with a person on it, and a starved stat reads 'not enough' and its name, like 'not enough polish'.",
+        "refs": [
+          "#2182"
         ]
       },
       {
         "area": "Pacing",
         "title": "Emergencies and big questions get their own timing",
-        "body": "At 2x and 4x, emergencies come further apart, and the follow-up card after an attack, or the outage card that offers to call in consultants, opens 5 seconds after the last card closes. Big questions (era choices, the VC and acquisition offers, mission tests) wait in line until they can be shown instead of vanishing after 180 seconds of play, and at 2x and 4x they come up after 90 seconds of running play instead of 150. No question opens by itself while the game is paused. On the new screen behind '?ui=next', questions also wait for an open panel to close. When the office answers a question without showing a card, it used to start a four-day week trial nobody chose. It now says 'Not now', and the exit bar goes up on the three late starts to match.",
+        "body": "At 2x and 4x, emergencies come further apart, and the follow-up card after an attack, or the outage card that offers to call in consultants, opens 5 seconds after the last card closes. Big questions (era choices, the VC and acquisition offers, mission tests) wait in line until they can be shown instead of vanishing after 180 seconds of play, and at 2x and 4x they come up after 90 seconds of running play instead of 150. No question opens by itself while the game is paused. When the office answers a question without showing a card, it used to start a four-day week trial nobody chose. It now says 'Not now', and the exit bar goes up on the three late starts to match.",
         "refs": [
           "#2354",
           "#2347",
@@ -60,120 +147,30 @@
         ]
       },
       {
-        "area": "Company",
-        "title": "Updates keep their score unless the work changed",
-        "body": "An update now starts from the last version's score and moves only by how much the work's quality changed. Built as well as the last version, it ships at the same score, and a weaker one drops by the gap in the work, not by the luck of the review draw. The launch card's reasons for a lower review now include 'mostly built by agents', for when automation did more than half the work with a person on it, and a starved stat reads 'not enough' and its name, like 'not enough polish'.",
+        "area": "Eras",
+        "title": "The retailer clears only the boxes it can't sell",
+        "body": "Four weeks after a boxed product's first delivery, the retailer used to pull every unsold box, even while the product was still selling. Now it keeps eight weeks of copies at the rate the product has sold since delivery, withdraws the rest, and charges 20% of their manufacturing cost, capped at $8K. A toast names the product, the copies and the bill, like 'The retailer cleared 556 unsold ClipNet boxes. Buyback $1,360.' If everything left will sell, nothing is withdrawn and nothing is said. Reports > Inventory shows a Withdrawn count beside units sold, and a product that lost its whole shelf without selling reads 'cleared by the retailer' rather than 'sold out'.",
         "refs": [
-          "#2182"
-        ]
-      },
-      {
-        "area": "People",
-        "title": "Staff walk round each other and talk from their chairs",
-        "body": "People now see each other coming. Two walkers meeting head-on each step to their right, a walker eases round someone standing in the way, and in a tight squeeze both turn a shoulder and lean away. Pets make room for people and go round the office robot, which looks for a way round every 3 seconds instead of creeping through. Two founders chatting from their chairs now say the line sitting down, instead of getting up and walking round the desks. Anyone seated, using an item or part of a staged scene stays put.",
-        "refs": [
-          "#2205",
-          "#2214",
-          "#2224",
-          "#2244",
-          "#2365"
+          "#2160",
+          "#2219"
         ],
         "media": [
           {
-            "src": "media/2026-12-22/2214-crop-pass.webp",
+            "src": "media/2026-12-22/2219-crop-needs.webp",
             "kind": "image",
-            "caption": "Two people step round each other between the desks"
-          }
-        ]
-      },
-      {
-        "area": "People",
-        "title": "Staff look like themselves",
-        "body": "Every person now has a look of their own: eye shape and colour, brows, freckles or a blush for some, facial hair for people with deeper voices, and their own height, glasses and hats. Bodies have bigger faces and shaped hair, and long hair, ponytails, braids and scarves trail behind people as they walk and swing when they stop (off on Low). People typing hold their chin up so their face shows, and the starting desks turn to face the camera, with a free seat that shows a face filled before one that doesn't. Each person can train once every 26 weeks, and the card says when they can go again, like 'Trained recently. Can go again in 12 weeks'.",
-        "refs": [
-          "#2328",
-          "#2299",
-          "#2339",
-          "#2344",
-          "#2326",
-          "#2346",
-          "#2348"
-        ],
-        "media": [
-          {
-            "src": "media/2026-12-22/2326-garage-after-crop.webp",
-            "kind": "image",
-            "caption": "Six teammates, each with their own look, typing at their desks"
+            "caption": "Needs You warns that the retailer cleared ClipNet, with reorder buttons"
           },
           {
-            "src": "media/2026-12-22/2348-crop-card.webp",
+            "src": "media/2026-12-22/2219-crop-inventory.webp",
             "kind": "image",
-            "caption": "The training card says Uzma can go again in 26 weeks"
-          }
-        ]
-      },
-      {
-        "area": "Art",
-        "title": "Real places outside, and a camera swoop",
-        "body": "Each office stands in a real place: the garage on a suburban street with a drive and neighbours' gardens, the Office Floor on a square with a fountain and a kiosk, and HQ on a campus with a pond and the town behind. Cars, passers-by and a dog move past, the windows show that scenery tinted by the era, and at night the buildings light up window by window. The Office Floor's carpet gets a warm colour for each era, tan before the internet, honey in Web 2.0, a rosy beige in Agents and clay in Plateau. For an office move and the printer smash, the camera leaves the overhead view, flies in close and comes back without a cut, and the clock stops while it plays.",
-        "refs": [
-          "#2220",
-          "#2336",
-          "#2392"
-        ],
-        "media": [
-          {
-            "src": "media/2026-12-22/2220-crop-floor-neighbours.webp",
-            "kind": "image",
-            "caption": "Neighbouring buildings and a rooftop terrace beside the office floor"
-          },
-          {
-            "src": "media/2026-12-22/2220-crop-garage-garden.webp",
-            "kind": "image",
-            "caption": "A garden with a patio, grill and washing line beside the garage"
-          }
-        ]
-      },
-      {
-        "area": "Art",
-        "title": "New desks, and things that fall stay put",
-        "body": "Desks, chairs, plants and coffee gear have new models: honey desks with a grey mat, a drawer unit and tapered legs, swivel chairs with curved backs, and broad-leaved plants in banded pots. Things that break or scatter now fall and lie where they land: pieces of a smashed printer or screen stay for half a minute, confetti for about 24 seconds, and the papers, pens and mugs on the desks fly up when a new office lands. On Low or with reduced motion nothing is thrown.",
-        "refs": [
-          "#2355",
-          "#2310"
-        ],
-        "media": [
-          {
-            "src": "media/2026-12-22/2355-crop-desks.webp",
-            "kind": "image",
-            "caption": "The new desks with drawer units, curved chairs and leafy plants"
-          }
-        ]
-      },
-      {
-        "area": "Interface",
-        "title": "The whole game wears the design kit's look",
-        "body": "Words are set in Baloo 2 and figures in Barlow Semi Condensed, with the kit's colours in place of the old ones. Buttons are raised pieces: yellow for the one main action, red for danger, and the selected tab or speed sits sunk in mint with a ring. Panels and popups are cream in a green frame, Yak's in purple, an outage in red, and a question's title sits on a yellow plaque. The new screen behind '?ui=next' fits laptops and phones better and keeps every award on screen.",
-        "refs": [
-          "#2368",
-          "#2379",
-          "#2401",
-          "#2309",
-          "#2319",
-          "#2334"
-        ],
-        "media": [
-          {
-            "src": "media/2026-12-22/2401-crop-look.webp",
-            "kind": "image",
-            "caption": "The office with its cream panels, green frames and a yellow question plaque"
+            "caption": "ClipNet's inventory shows 100 boxes withdrawn and the buyback bill"
           }
         ]
       },
       {
         "area": "Fixes",
         "title": "Smaller fixes",
-        "body": "After founding or continuing a company, the office shows your own people instead of the title screen's. HUD tiles stay inside their boxes, and the meters move to a second row on a narrow window. A letter's reader sits down in the chair before reading, and no longer swings a leg through the desk as they get up. Squad pills are pill-sized again, and tinting an empty desk's mat no longer recolours the wall trim. At night people stay readable from every camera view, and shadows on Medium and High have smoother edges.",
+        "body": "After founding or continuing a company, the office shows your own people instead of the title screen's. HUD tiles stay inside their boxes, and the meters move to a second row on a narrow window. A letter's reader sits down in the chair before reading, and no longer swings a leg through the desk as they get up. Squad pills are pill-sized again, and tinting an empty desk's mat no longer recolors the wall trim. At night people stay readable from every camera view, and shadows on Medium and High have smoother edges.",
         "refs": [
           "#2367",
           "#2236",
