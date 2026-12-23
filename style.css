@@ -154,8 +154,8 @@ p { margin: 0; }
 /* Eras */
 .eras { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
 .era { padding: 22px; display: flex; flex-direction: column; gap: 10px; }
-.era .emblem { width: 88px; height: 88px; border-radius: 50%; background: var(--cream-2); border: var(--bw) solid var(--ink); box-shadow: 0 4px 0 var(--ink); display: flex; align-items: center; justify-content: center; margin-bottom: 6px; }
-.era .emblem img { width: 54px; height: 54px; }
+.era .emblem { margin: 0 0 2px -8px; }
+.era .emblem img { display: block; width: 112px; height: 112px; }
 .era .when { font-size: 14px; font-weight: 600; color: var(--ink-soft); }
 .era h3 { font-size: 21px; }
 .era p { font-size: 15px; color: var(--ink-soft); }
