@@ -56,7 +56,7 @@
   <main>
     <section id="trailer" class="trailer section">
       <div class="wrap">
-        <h2>A minute of company history</h2>
+        <h2>A short company history</h2>
         <div class="player" id="player">
           <img src="img/trailer-poster.webp" alt="" loading="lazy">
           <button class="play-btn" type="button" aria-label="Play the trailer" id="play-trailer">
@@ -389,6 +389,9 @@
       video.controls = true;
       video.autoplay = true;
       video.playsInline = true;
+      const subtitles = document.createElement('track');
+      Object.assign(subtitles, { kind: 'subtitles', srclang: 'en', label: 'English', src: 'media/trailer.en.vtt', default: true });
+      video.append(subtitles);
       document.getElementById('player').replaceChildren(video);
       video.focus();
     });

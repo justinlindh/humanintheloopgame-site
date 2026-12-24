@@ -22,7 +22,7 @@ const out = resolve(opt('out', join(root, 'shots/preview')));
 const threshold = Number(opt('threshold', '0.04'));
 const cards = !args.includes('--no-cards');
 const VIEWPORTS = [{ width: 1440, height: 900, mobile: false }, { width: 390, height: 844, mobile: true }];
-const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.webm': 'video/webm', '.json': 'application/json' };
+const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.vtt': 'text/vtt','.mp4': 'video/mp4', '.webm': 'video/webm', '.json': 'application/json' };
 
 await rm(join(root, '_site'), { recursive: true, force: true });
 execFileSync('bash', [join(root, 'scripts/stage-site.sh')], { stdio: 'inherit' });
