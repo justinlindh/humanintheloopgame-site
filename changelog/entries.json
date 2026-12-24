@@ -6,7 +6,7 @@
       {
         "area": "Decisions",
         "title": "A stranger tests your first product, and a card asks who is paying",
-        "body": "Halfway through the first product a stranger walks in, sits at a desk and gets stuck on one of four problems while the founders hide. The question opens after 8 seconds. Watch in silence adds 10% more work and one more review point to every launch (10 at most), Explain everything gives the team +3 meaning, and skipping it leaves the problem unfixed before launch. Separately, a new company's first decision, Who is paying for this?, comes when work starts on its first product: we are (full final score), friends and family (+$40,000 cash, final score x0.99), or an investor (+$190,000 cash, +8 brand, two senior candidates, final score x0.96).",
+        "body": "Halfway through the first product a stranger walks in, sits at a desk and gets stuck on one of four problems while the founders hide. The question opens after 8 seconds. Watch in silence adds 10% more work to fix the problem, and each of that product's launch reviews scores one point higher (10 at most). Explain everything gives the team +3 meaning and skipping saves 10% of the work, but both leave the problem in. Separately, a new company's first decision, Who is paying for this?, comes when work starts on its first product: we are (full final score), friends and family (+$40,000 cash, final score x0.99), or an investor (+$190,000 cash, +8 brand, two senior candidates, final score x0.96).",
         "refs": [
           "#2877",
           "#2702",
@@ -31,7 +31,7 @@
       {
         "area": "Moments",
         "title": "Launches and the end of a run are filmed",
-        "body": "A launch is now filmed from close by. The company's first one plays in full in every game, about 5.5 seconds, with the camera over a founder's shoulder as their hand comes down on a red button and both arms go up. Each later product gets a 3-second version. The press makes a springy clunk, then the fanfare, then the crowd cheer, and skipping the scene stops them. A run now ends on film too: the camera drops to a founder at their desk, who beams after a win or looks worried after a loss, then pulls back over the whole office for 4.6 seconds before the score opens. Office moves, the printer smash and launches also get camera swoops that fly in and back without a cut, and the Camera swoops switch in Settings turns them off.",
+        "body": "A launch is now filmed from close by. The company's first one plays in full in every game, about 5.5 seconds, with the camera over a founder's shoulder as their hand comes down on a red button and both arms go up. Each later product gets a 3-second version. The press makes a springy clunk, then the fanfare, then the crowd cheer, and skipping the scene stops them. A run now ends on film too: the camera drops to a founder at their desk, who beams after a win or looks worried after a loss, then pulls back over the whole office before the score opens, 4.6 seconds in all. Office moves, the printer smash and launches also get camera swoops that fly in and back without a cut, and the Camera swoops switch in Settings turns them off.",
         "refs": [
           "#2468",
           "#2460",
@@ -57,16 +57,16 @@
         ],
         "media": [
           {
-            "src": "media/2026-12-23/2863-nobody-home.webp",
+            "src": "media/2026-12-23/2724-outage.webp",
             "kind": "image",
-            "caption": "Deskhub is down and nobody here knows how to fix it"
+            "caption": "Red light, red screens, and people on their way"
           }
         ]
       },
       {
         "area": "Moments",
         "title": "Training comes back as a scene",
-        "body": "Someone sent to a course or conference walks to a clear spot, sets a travel bag down, waves at the camera and leaves. They come back in a graduate's cap while their gains go up one number at a time on a card. A conference costs $8,000 and keeps them away for a week, for +7 to +13 meaning, +0.5 brand, up to +4 in two skills and a 15% chance of a product idea. A course costs $5,000 and two weeks away, for up to +4 in the two skills they use most and a 10% chance of a product idea. A workshop costs $2,000, they stay at their desk reading all week, and a chosen skill goes up 1 to 5 before they cheer with confetti. Each person can go once every 26 weeks.",
+        "body": "Someone sent to a course or conference walks to a clear spot, sets a travel bag down, waves at the camera and leaves. They come back in a graduate's cap while their gains go up one number at a time on a card. A conference costs $8,000 and keeps them away for a week, for +7 to +13 meaning, +0.5 brand, up to +4 in two skills and a 15% chance of a product idea. A course costs $5,000 and two weeks away, for up to +4 in the two skills they use most and a 10% chance of a product idea. Now and then someone returns from either with a breakthrough: a new trait, or a big jump in one skill. A workshop costs $2,000, they stay at their desk reading all week, and a chosen skill goes up 1 to 5 before they cheer with confetti. Each person can go once every 26 weeks.",
         "refs": [
           "#2391",
           "#2435",
@@ -141,24 +141,24 @@
       },
       {
         "area": "Office",
-        "title": "Foosball tables play, desks build themselves, and the printer comes apart",
-        "body": "Foosball tables are played now: two people stand head to head while an orange ball runs between the rods, and the winner celebrates while the loser groans. A table costs $900 for +4% meaning recovery and -1% output, and needs clear room on both long sides. A desk you buy puts itself together in 1.3 seconds, from the mat to the chair. The printer is built from 13 parts and comes apart where the bat lands, and the wreck that stays is what that smash left. The rest of the furniture has new models too.",
+        "title": "Desks build themselves, and the printer comes apart",
+        "body": "A desk you buy puts itself together in 1.3 seconds, from the mat to the chair. The printer is built from 13 parts and comes apart where the bat lands, and the wreck that stays is what that smash left. People playing foosball or ping pong now stay facing the table when somebody talks to them, and only their eyes turn. The rest of the furniture has new models.",
         "refs": [
-          "#2622",
-          "#2403",
           "#2750",
-          "#2680"
+          "#2680",
+          "#2622",
+          "#2403"
         ],
         "media": [
-          {
-            "src": "media/2026-12-23/2622-foosball.webp",
-            "kind": "image",
-            "caption": "A game of foosball, one on each side"
-          },
           {
             "src": "media/2026-12-23/2680-printer-parts.webp",
             "kind": "image",
             "caption": "The printer, a few hits in"
+          },
+          {
+            "src": "media/2026-12-23/2622-foosball.webp",
+            "kind": "image",
+            "caption": "Somebody is talking, and both keep playing"
           }
         ]
       },
