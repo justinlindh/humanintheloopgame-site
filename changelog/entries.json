@@ -1,5 +1,192 @@
 [
   {
+    "date": "2026-12-23",
+    "headline": "Launches, outages and the end of a run are filmed, a stranger tests your first product, and training comes back as a scene",
+    "items": [
+      {
+        "area": "Decisions",
+        "title": "A stranger tests your first product, and a card asks who is paying",
+        "body": "Halfway through the first product a stranger walks in, sits at a desk and gets stuck on one of four problems while the founders hide. The question opens after 8 seconds. Watch in silence adds 10% more work and one more review point to every launch (10 at most), Explain everything gives the team +3 meaning, and skipping it leaves the problem unfixed before launch. Separately, a new company's first decision, Who is paying for this?, comes when work starts on its first product: we are (full final score), friends and family (+$40,000 cash, final score x0.99), or an investor (+$190,000 cash, +8 brand, two senior candidates, final score x0.96).",
+        "refs": [
+          "#2877",
+          "#2702",
+          "#2663",
+          "#2652",
+          "#2438",
+          "#2662"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-23/2702-user-test.webp",
+            "kind": "image",
+            "caption": "The stranger is on page 4 of 11"
+          },
+          {
+            "src": "media/2026-12-23/2662-who-pays.webp",
+            "kind": "image",
+            "caption": "What each kind of money costs, before you take it"
+          }
+        ]
+      },
+      {
+        "area": "Moments",
+        "title": "Launches and the end of a run are filmed",
+        "body": "A launch is now filmed from close by. The company's first one plays in full in every game, about 5.5 seconds, with the camera over a founder's shoulder as their hand comes down on a red button and both arms go up. Each later product gets a 3-second version. The press makes a springy clunk, then the fanfare, then the crowd cheer, and skipping the scene stops them. A run now ends on film too: the camera drops to a founder at their desk, who beams after a win or looks worried after a loss, then pulls back over the whole office for 4.6 seconds before the score opens. Office moves, the printer smash and launches also get camera swoops that fly in and back without a cut, and the Camera swoops switch in Settings turns them off.",
+        "refs": [
+          "#2468",
+          "#2460",
+          "#2525",
+          "#2373",
+          "#2619"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-23/2468-first-launch.webp",
+            "kind": "image",
+            "caption": "The company's first launch, seen over the founder's shoulder"
+          }
+        ]
+      },
+      {
+        "area": "Moments",
+        "title": "Outages play out as scenes you can watch",
+        "body": "A product outage now plays out in the office. A red alarm light turns over the server rack or a desk, and the people named leave their standup or party to get there while the clock waits 12 seconds, or 15 for the worst. Halfway through, the lights blink green before going red again, and a fix brings confetti and a cheer. When nobody here can debug it, the card offers consultants for $45,000, or an emergency contractor for $15,000 and 3 tech debt that clears the outage after 2 weeks. A small incident you catch is a six-second glance and a thumbs-up.",
+        "refs": [
+          "#2724",
+          "#2863"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-23/2863-nobody-home.webp",
+            "kind": "image",
+            "caption": "Deskhub is down and nobody here knows how to fix it"
+          }
+        ]
+      },
+      {
+        "area": "Moments",
+        "title": "Training comes back as a scene",
+        "body": "Someone sent to a course or conference walks to a clear spot, sets a travel bag down, waves at the camera and leaves. They come back in a graduate's cap while their gains go up one number at a time on a card. A conference costs $8,000 and keeps them away for a week, for +7 to +13 meaning, +0.5 brand, up to +4 in two skills and a 15% chance of a product idea. A course costs $5,000 and two weeks away, for up to +4 in the two skills they use most and a 10% chance of a product idea. A workshop costs $2,000, they stay at their desk reading all week, and a chosen skill goes up 1 to 5 before they cheer with confetti. Each person can go once every 26 weeks.",
+        "refs": [
+          "#2391",
+          "#2435",
+          "#2503",
+          "#2584",
+          "#2649"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-23/2503-c-done-desktop.webp",
+            "kind": "image",
+            "caption": "Back from a course: skills climb and a promotion lands"
+          }
+        ]
+      },
+      {
+        "area": "Pacing",
+        "title": "Small questions move into Yak, and big ones wait for you",
+        "body": "Eleven light questions (tabs or spaces, the skeptic's speech, the cloud bill, the agents' invoice and seven more) now come up as a reply prompt in Yak, so the clock runs on while you answer. Each prompt says what every reply does and what happens if you ignore it. Big calls now wait: the moonshot pitch and the founders' last bet stay open until you answer, and the rebrand question is asked until you have seen it. Questions that need an answer come ahead of everyday ones, none opens while an incident scene plays, and the attack's card goes first when that scene ends. A question you never saw no longer changes anything.",
+        "refs": [
+          "#2825",
+          "#2751",
+          "#2470",
+          "#2389",
+          "#2687",
+          "#2657",
+          "#2386"
+        ]
+      },
+      {
+        "area": "People",
+        "title": "You can see who is tired, and what people feel",
+        "body": "Someone running low on energy now shows it at their desk: they nod off, jolt awake and yawn, and a crooked stack of coffee cups grows behind their screen, up to seven of them when they are about to burn out. Strong feelings read from across the office: a laugh or a gasp opens the mouth wide, and the head moves along. Click someone and they lift their face to look at you.",
+        "refs": [
+          "#2779",
+          "#2783",
+          "#2811"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-23/2783-faces.webp",
+            "kind": "image",
+            "caption": "The same feelings, before (top) and now (bottom)"
+          }
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "A new title screen and a one-screen founding",
+        "body": "The title screen now shows your last company's office behind a card with its cash, people and what needs you, and Continue goes straight back in. Founding is one screen called Your company: two founders you can swap (Swap offers six jobs), a name with an Another button for stock suggestions, and a starting year. Picking a year opens a timeline of the eight starts, each card saying what you sell, what you start with, how long it lasts and its final score as a share of a 2019 game. Save files can be exported, imported and deleted from the title screen.",
+        "refs": [
+          "#2522",
+          "#2577"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-23/2522-crop-company-card.webp",
+            "kind": "image",
+            "caption": "Name your company, or press Another for a new suggestion"
+          },
+          {
+            "src": "media/2026-12-23/2577-crop-card.webp",
+            "kind": "image",
+            "caption": "The 2025 card shows what you start with and score share"
+          },
+          {
+            "src": "media/2026-12-23/2522-crop-title-card.webp",
+            "kind": "image",
+            "caption": "Your last company waits on the title screen, with Continue"
+          }
+        ]
+      },
+      {
+        "area": "Office",
+        "title": "Foosball tables play, desks build themselves, and the printer comes apart",
+        "body": "Foosball tables are played now: two people stand head to head while an orange ball runs between the rods, and the winner celebrates while the loser groans. A table costs $900 for +4% meaning recovery and -1% output, and needs clear room on both long sides. A desk you buy puts itself together in 1.3 seconds, from the mat to the chair. The printer is built from 13 parts and comes apart where the bat lands, and the wreck that stays is what that smash left. The rest of the furniture has new models too.",
+        "refs": [
+          "#2622",
+          "#2403",
+          "#2750",
+          "#2680"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-23/2622-foosball.webp",
+            "kind": "image",
+            "caption": "A game of foosball, one on each side"
+          },
+          {
+            "src": "media/2026-12-23/2680-printer-parts.webp",
+            "kind": "image",
+            "caption": "The printer, a few hits in"
+          }
+        ]
+      },
+      {
+        "area": "Sound",
+        "title": "New tunes for the big moments, and music that knows you are broke",
+        "body": "Launches, office moves, most new eras and both endings have new tunes in one city pop style, and the Classic playlist gets a fourth song. When cash drops below zero, the music turns darker and thinner, on every radio station. Through the last four losing weeks a clock ticks along, faster as the end gets closer. Get back above zero and both stop at once.",
+        "refs": [
+          "#2765",
+          "#2630"
+        ]
+      },
+      {
+        "area": "Fixes",
+        "title": "Smaller fixes",
+        "body": "The office robot steps round people in its way instead of jerking forward. Someone back from time off returns to the job they had, so an agent checker keeps checking after a holiday. Product of the Year now goes only to something shipped that year. On a phone, Yak folds while a question card is up and opens again after it. People at the whiteboard keep their own places, and a napper on the couch lies along the seat.",
+        "refs": [
+          "#2785",
+          "#2792",
+          "#2846",
+          "#2796",
+          "#2410",
+          "#2466"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "headline": "Everyone at your company looks like themselves, every office stands in a real place, and the interface has a new look",
     "items": [
