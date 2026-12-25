@@ -1,5 +1,161 @@
 [
   {
+    "date": "2026-12-24",
+    "headline": "Staff get one Energy number and sick leave, checking the agents now sets what automation costs, and 1999 ends on camera",
+    "items": [
+      {
+        "area": "People",
+        "title": "One Energy number, and burnout means sick leave",
+        "body": "Each person now has one Energy number, 100 minus their strain, which is how much rest they have before burnout. A normal week at work costs more than it gives back, and Crunch Mode, short staffing, outages and pushes cost more, while time off, vacations, coffee, standing desks and pizza give it back. Below 70 people work slower, at 40 they look exhausted, and at 15 they burn out. Someone burnt out for four weeks in a row is signed off sick for three, then comes back rested to the same job but earns no Meaning from it, so time off at the first warning is the better deal. Weeks away are now fixed: a vacation is one week, time off or a course two, a conference one and a sabbatical four.",
+        "refs": [
+          "#2589",
+          "#2609",
+          "#2933",
+          "#2971"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/2609-list-desktop.webp",
+            "kind": "image",
+            "caption": "The staff list shows one Energy bar and number per person"
+          }
+        ]
+      },
+      {
+        "area": "People",
+        "title": "Skill counts in the job, and mentors work beside their own",
+        "body": "A person's level now sets how much they get done, 1% more for each level, and how well they fix outages. Each job leans on one skill: Craft in support, Building in sales, Ideas in marketing, and Rigor in security and in checking the agents. A mid or senior can mentor one junior while doing their own job, at no cost to it: the junior learns more than twice as fast and both find more Meaning in the week. The pair pauses while either is away and ends when the junior is promoted or one of them leaves. Forty weeks of mentoring earns Natural Mentor, which makes mentoring 1.3 times as strong and Meaning recovery 1.1 times, and the person page no longer shows a Speed or Know-how number.",
+        "refs": [
+          "#3030",
+          "#2895",
+          "#2986"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/2895-n-person-1920x1080.webp",
+            "kind": "image",
+            "caption": "A person's page highlights the skill that counts most in Support"
+          }
+        ]
+      },
+      {
+        "area": "Company",
+        "title": "Checking the agents now sets what automation costs",
+        "body": "The Rigor of whoever checks the agents decides what automation costs each week. With all the work covered, Rigor 90 makes it 20% cheaper, Rigor 70 leaves the price alone, and Rigor 50 adds 20%. With nobody checking it costs 30% more, work nobody gets round to counts as Rigor 40, and a weak checker never makes it dearer than that. Pick people to check opens a list in Automation with each person's Rigor, what they are doing now and the hours they would add, and the card says what checking adds or saves each week. Each quarter turn of an automation dial brings one agent into the office, the first ones at empty desks and the rest as small bots on the floor.",
+        "refs": [
+          "#3138",
+          "#3143",
+          "#3135",
+          "#3139"
+        ]
+      },
+      {
+        "area": "Office",
+        "title": "An office fridge, and Crunch Mode tires people less",
+        "body": "The Office Fridge costs $1,200 once, one per office, and takes one tile with a free one in front of it. Crunch Mode's extra tiredness is a third lower for the whole company, and without Crunch Mode it only looks good. People wander over, pull the door open and stare into it for about six seconds, then settle for a carton of juice. About one visit in seven their lunch is gone and a colleague's note is left where it was, and the sign on the door, PLEASE LABEL YOUR FOOD, grows a changelog in Yak. The door gives a short dry sound as it opens and shuts, and a low hum sounds while it stands open.",
+        "refs": [
+          "#3045",
+          "#3050",
+          "#3043"
+        ]
+      },
+      {
+        "area": "Office",
+        "title": "New Classic companies can move when they can afford it",
+        "body": "A company founded in Classic now moves office when it can afford to, not on a set date. The Office Floor costs $120K and opens after a year at $100K a month, or once the bank holds $450K from week 83, and the HQ costs $3M with no opening date. Other starts pay $60K and $750K and wait two and five years, and saves from before this keep the old dates. The Office panel lists what a move needs as a checklist, with the price and where the company stands. The move itself is filmed from the street: the new office lands on the old one on the bottom of a packing crate, and the desks put themselves together in a wave from the back of the room.",
+        "refs": [
+          "#3106",
+          "#3108",
+          "#3003",
+          "#3035"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/3108-line-crop.webp",
+            "kind": "image",
+            "caption": "The Office panel shows the move price and what stays banked"
+          }
+        ]
+      },
+      {
+        "area": "Moments",
+        "title": "1999 ends on camera, and the big firsts get a shot",
+        "body": "On the last tick of 1999 the team lines up at the wall clock, the camera flies past their worried faces, and at midnight everyone drops to their knees with their hands over their heads, and nothing happens. A clock ticks faster over a rising drone, stops dead at midnight, then ticks on its own, and the top bar stays on 1999 until midnight. The first SEV1 of a game is filmed too: the camera flies in beside whoever sees it first, their screen turns red and the alarm sounds, a submarine diving alarm that now plays for outages and incidents. The first person to leave after eight years or more gets a scene, walking out with a box, a plant and a framed picture, and the first $1M month sends two founders out with a giant check that then hangs on the wall. Each of these plays once a game, and a click or key ends it.",
+        "refs": [
+          "#3088",
+          "#3107",
+          "#3129",
+          "#3140",
+          "#3142",
+          "#3145",
+          "#3073",
+          "#3157",
+          "#2935",
+          "#2977",
+          "#2981",
+          "#3068",
+          "#2915",
+          "#2991",
+          "#2996",
+          "#3059"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/3088-y2k-window-left.webp",
+            "kind": "image",
+            "caption": "Worried faces as the clock nears midnight on 31 December 1999"
+          }
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "The new screen is the only one, with company numbers and a product list",
+        "body": "The Classic interface is gone: its switch in Settings and the old address are removed, and a player who had chosen Classic gets the current screen with their other settings kept. A phone has a Numbers key that opens Brand, Know-how, Income, Team, Fame and the market trend, every temporary effect and every payment still to come. The Products menu opens on your products with what each brings in a week, and each product's owner is the highest-level person on the team that shipped it, with owning changing no numbers. New Product is chosen by picture, with slots for kind of app, approach, model, size and team. A launch without its own card leaves a note under the time keys, and cards come for the first product, the first in each category, a score of 9 or more or under 5, and a boxed product waiting for its first order.",
+        "refs": [
+          "#2950",
+          "#3046",
+          "#3122",
+          "#2885",
+          "#3013",
+          "#3031",
+          "#3028",
+          "#3019",
+          "#3075",
+          "#2949",
+          "#2952"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/2952-note-crop.webp",
+            "kind": "image",
+            "caption": "A small launch note shows the score and what fell short"
+          }
+        ]
+      },
+      {
+        "area": "Fixes",
+        "title": "Smaller fixes",
+        "body": "The first user test now opens before the first launch at any speed, and a finished first product waits up to three weeks for it. Incident cards say only what happened, so an attack caught before anything went down no longer says the product is back up. The first question from a family or an investor can't run out before you have seen it. Responders walk to their new seats when the Network Operations Center is upgraded or moved. Everyone's eyes now have a white crescent, and the darker skin tones get softer rings, so the eyes no longer read as one black mask.",
+        "refs": [
+          "#2908",
+          "#2916",
+          "#2912",
+          "#3097",
+          "#2969",
+          "#3048",
+          "#3060"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/2916-launch-right-away-crop.webp",
+            "kind": "image",
+            "caption": "The first user test card offers three choices before launch"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "headline": "Launches, outages and the end of a run are filmed, a stranger tests your first product, and training comes back as a scene",
     "items": [
