@@ -1,12 +1,63 @@
 [
   {
     "date": "2026-12-24",
-    "headline": "Staff get one Energy number and sick leave, checking the agents now sets what automation costs, and 1999 ends on camera",
+    "headline": "A new screen for everyone, one Energy number for staff, and 1999 ends on camera",
     "items": [
+      {
+        "area": "Interface",
+        "title": "The game has a new screen, for everyone",
+        "body": "Everybody now gets the new screen: the office stays calm and clear, with a few big buttons at the bottom, and pictures stand in for a lot of the text. The People list shows each person's mood as a little face on their portrait, and the Team figure at the top turns flat as soon as anyone is slowing down or burnt out. A phone held upright gets one bar at the top, with everything that costs money or signals danger still on show. The old screen and its switch in Settings are gone, and anyone who was on it gets the new one with their other settings kept.",
+        "refs": [
+          "#2950",
+          "#3046",
+          "#2961",
+          "#3069"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/screen.webp",
+            "kind": "image",
+            "caption": "The new screen: the office, a few figures and a few big buttons"
+          },
+          {
+            "src": "media/2026-12-24/phone.webp",
+            "kind": "image",
+            "caption": "An upright phone gets one bar and more room for the office"
+          }
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "Products show what they earn, and you pick new ones by picture",
+        "body": "The Products menu opens on your products with what each brings in a week, and a new product is built by choosing pictures for the kind of app, approach, model, size and team. A phone has a Numbers key that opens Brand, Know-how, Income, Team, Fame and the market trend, with every temporary effect and every payment still to come. A launch without a card of its own leaves a note under the time keys, and cards come for the first product, the first in each category, a score of 9 or more or under 5, and a boxed product waiting for its first order. Each product's owner is now the highest-level person on the team that shipped it, and owning changes no numbers. Every review outlet has its own picture, the early-era papers included.",
+        "refs": [
+          "#3031",
+          "#3019",
+          "#2952",
+          "#3081"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/products.webp",
+            "kind": "image",
+            "caption": "Each product with what it brings in a week"
+          },
+          {
+            "src": "media/2026-12-24/newproduct.webp",
+            "kind": "image",
+            "caption": "A new product, chosen by picture"
+          },
+          {
+            "src": "media/2026-12-24/2952-note-crop.webp",
+            "kind": "image",
+            "caption": "A small launch note shows the score and what fell short"
+          }
+        ]
+      },
       {
         "area": "People",
         "title": "One Energy number, and burnout means sick leave",
-        "body": "Each person now has one Energy number, 100 minus their strain, which is how much rest they have before burnout. A normal week at work costs more than it gives back, and Crunch Mode, short staffing, outages and pushes cost more, while time off, vacations, coffee, standing desks and pizza give it back. Below 70 people work slower, at 40 they look exhausted, and at 15 they burn out. Someone burnt out for four weeks in a row is signed off sick for three, then comes back rested to the same job but earns no Meaning from it, so time off at the first warning is the better deal. Weeks away are now fixed: a vacation is one week, time off or a course two, a conference one and a sabbatical four.",
+        "body": "Each person now has one Energy number: how much rest they have left before burnout. A normal week at work costs more than it gives back, and Crunch Mode, short staffing, outages and pushes cost more, while time off, vacations, coffee, standing desks and pizza give it back. Below 70 people work slower, at 40 they look exhausted, and at 15 they burn out. Someone burnt out from low Energy for four weeks in a row is signed off sick for three, then comes back rested to the same job but earns no Meaning from it, so time off at the first warning is the better deal. Weeks away are now fixed: a vacation is one week, time off or a course two, a conference one and a sabbatical four.",
         "refs": [
           "#2589",
           "#2609",
@@ -15,9 +66,9 @@
         ],
         "media": [
           {
-            "src": "media/2026-12-24/2609-list-desktop.webp",
+            "src": "media/2026-12-24/people.webp",
             "kind": "image",
-            "caption": "The staff list shows one Energy bar and number per person"
+            "caption": "The People list: one Energy bar each, and a mood face"
           }
         ]
       },
@@ -47,22 +98,42 @@
           "#3143",
           "#3135",
           "#3139"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/agents.webp",
+            "kind": "image",
+            "caption": "Agents with no free desk stand in rows as small bots"
+          }
         ]
       },
       {
         "area": "Office",
-        "title": "An office fridge, and Crunch Mode tires people less",
-        "body": "The Office Fridge costs $1,200 once, one per office, and takes one tile with a free one in front of it. Crunch Mode's extra tiredness is a third lower for the whole company, and without Crunch Mode it only looks good. People wander over, pull the door open and stare into it for about six seconds, then settle for a carton of juice. About one visit in seven their lunch is gone and a colleague's note is left where it was, and the sign on the door, PLEASE LABEL YOUR FOOD, grows a changelog in Yak. The door gives a short dry sound as it opens and shuts, and a low hum sounds while it stands open.",
+        "title": "An office fridge, and furniture that puts itself together",
+        "body": "The Office Fridge costs $1,200 once, one per office, takes one tile with a free one in front, and makes Crunch Mode's extra tiredness a third lower for the whole company; without Crunch Mode it only looks good. People pull the door open, stare in for about six seconds and settle for a carton of juice, and about one visit in seven their lunch is gone with a colleague's note in its place, while the door sign, PLEASE LABEL YOUR FOOD, grows a changelog in Yak. The door gives a short dry sound, and a low hum sounds while it stands open. The rest of the furniture now puts itself together when bought or upgraded: the espresso machine, trophy case, operations center, plants, library nook, arcade, server racks, water cooler, disk duplicator, retail display, standing desk, boombox and both wall pieces. That part is for the eyes only and changes no numbers.",
         "refs": [
           "#3045",
-          "#3050",
-          "#3043"
+          "#2973",
+          "#3099",
+          "#3121"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-24/fridge.webp",
+            "kind": "image",
+            "caption": "Somebody staring into the office fridge"
+          },
+          {
+            "src": "media/2026-12-24/build.webp",
+            "kind": "image",
+            "caption": "An espresso machine dropping into place on its cart"
+          }
         ]
       },
       {
         "area": "Office",
         "title": "New Classic companies can move when they can afford it",
-        "body": "A company founded in Classic now moves office when it can afford to, not on a set date. The Office Floor costs $120K and opens after a year at $100K a month, or once the bank holds $450K from week 83, and the HQ costs $3M with no opening date. Other starts pay $60K and $750K and wait two and five years, and saves from before this keep the old dates. The Office panel lists what a move needs as a checklist, with the price and where the company stands. The move itself is filmed from the street: the new office lands on the old one on the bottom of a packing crate, and the desks put themselves together in a wave from the back of the room.",
+        "body": "A company founded in Classic now moves office when it can afford to and is big enough, not on a set date. The Office Floor costs $120K and opens after a year at $100K a month, or once the bank holds $450K from week 83, and the HQ costs $3M with no opening date. Other starts pay $60K and $750K and wait two and five years, and saves from before this keep the old dates. The Office panel lists what a move needs as a checklist, with the price and where the company stands. The move itself is filmed from the street: the new office lands on the old one on the bottom of a packing crate, and the desks put themselves together in a wave from the back of the room.",
         "refs": [
           "#3106",
           "#3108",
@@ -78,64 +149,50 @@
         ]
       },
       {
-        "area": "Moments",
-        "title": "1999 ends on camera, and the big firsts get a shot",
-        "body": "On the last tick of 1999 the team lines up at the wall clock, the camera flies past their worried faces, and at midnight everyone drops to their knees with their hands over their heads, and nothing happens. A clock ticks faster over a rising drone, stops dead at midnight, then ticks on its own, and the top bar stays on 1999 until midnight. The first SEV1 of a game is filmed too: the camera flies in beside whoever sees it first, their screen turns red and the alarm sounds, a submarine diving alarm that now plays for outages and incidents. The first person to leave after eight years or more gets a scene, walking out with a box, a plant and a framed picture, and the first $1M month sends two founders out with a giant check that then hangs on the wall. Each of these plays once a game, and a click or key ends it.",
+        "area": "People",
+        "title": "The office misses people who leave",
+        "body": "When somebody leaves burnt out, the colleagues nearest turn to watch them go, worried and then sad. Somebody who leaves a desk now leaves a rubber duck, a cactus or a snow globe on it for 26 weeks, even after somebody new sits there. When you or the consultants let somebody go, a colleague writes about them in #general the week after. No number in the game changes.",
         "refs": [
-          "#3088",
-          "#3107",
-          "#3129",
-          "#3140",
-          "#3142",
-          "#3145",
-          "#3073",
-          "#3157",
-          "#2935",
-          "#2977",
-          "#2981",
-          "#3068",
-          "#2915",
-          "#2991",
-          "#2996",
-          "#3059"
+          "#2968",
+          "#3141",
+          "#3152",
+          "#3158"
         ],
         "media": [
           {
-            "src": "media/2026-12-24/3088-y2k-window-left.webp",
+            "src": "media/2026-12-24/keepsake.webp",
             "kind": "image",
-            "caption": "Worried faces as the clock nears midnight on 31 December 1999"
+            "caption": "A rubber duck stays on the desk as its owner leaves"
           }
         ]
       },
       {
-        "area": "Interface",
-        "title": "The new screen is the only one, with company numbers and a product list",
-        "body": "The Classic interface is gone: its switch in Settings and the old address are removed, and a player who had chosen Classic gets the current screen with their other settings kept. A phone has a Numbers key that opens Brand, Know-how, Income, Team, Fame and the market trend, every temporary effect and every payment still to come. The Products menu opens on your products with what each brings in a week, and each product's owner is the highest-level person on the team that shipped it, with owning changing no numbers. New Product is chosen by picture, with slots for kind of app, approach, model, size and team. A launch without its own card leaves a note under the time keys, and cards come for the first product, the first in each category, a score of 9 or more or under 5, and a boxed product waiting for its first order.",
+        "area": "Moments",
+        "title": "1999 ends on camera, big firsts get a shot, and food joins the waffles",
+        "body": "In a company started in the 1990s, the team lines up at the wall clock in the last week of 1999, the camera flies past their worried faces, and at midnight everyone drops to their knees with their hands over their heads, and nothing happens, while a ticking clock over a rising drone stops dead and then carries on. The first SEV1 of a game is filmed from beside whoever sees it first, with a submarine diving alarm that now plays for outages and incidents. The first person to leave after eight years or more walks out with a box, a plant and a framed picture, and the first $1M month sends two founders out with a giant check that then hangs on the wall. Each of these plays once a game and can be skipped. At half of the Waffle Parties a giant waffle, a syrup bottle and a pat of butter join the crowd and dance along, and the party's tune now plays twice.",
         "refs": [
-          "#2950",
-          "#3046",
-          "#3122",
-          "#2885",
-          "#3013",
-          "#3031",
-          "#3028",
-          "#3019",
-          "#3075",
-          "#2949",
-          "#2952"
+          "#3088",
+          "#3107",
+          "#3129",
+          "#3162"
         ],
         "media": [
           {
-            "src": "media/2026-12-24/2952-note-crop.webp",
+            "src": "media/2026-12-24/y2k.webp",
             "kind": "image",
-            "caption": "A small launch note shows the score and what fell short"
+            "caption": "Worried faces as the clock nears midnight on 31 December 1999"
+          },
+          {
+            "src": "media/2026-12-24/waffle.webp",
+            "kind": "image",
+            "caption": "Three food guests at a Waffle Party"
           }
         ]
       },
       {
         "area": "Fixes",
         "title": "Smaller fixes",
-        "body": "The first user test now opens before the first launch at any speed, and a finished first product waits up to three weeks for it. Incident cards say only what happened, so an attack caught before anything went down no longer says the product is back up. The first question from a family or an investor can't run out before you have seen it. Responders walk to their new seats when the Network Operations Center is upgraded or moved. Everyone's eyes now have a white crescent, and the darker skin tones get softer rings, so the eyes no longer read as one black mask.",
+        "body": "The first user test now opens before the first launch at any speed, and a finished first product waits up to three weeks for it. Incident cards say only what happened, so an attack caught before anything went down no longer says the product is back up. The first question from a family or an investor can't run out before you have seen it. The Security crew walks to its new seats when the Network Operations Center is upgraded or moved. Everyone's eyes now have a white crescent, and the darker skin tones get softer rings, so the eyes no longer read as one black mask.",
         "refs": [
           "#2908",
           "#2916",
