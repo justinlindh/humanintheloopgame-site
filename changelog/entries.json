@@ -6,7 +6,7 @@
       {
         "area": "Interface",
         "title": "The game has a new screen, for everyone",
-        "body": "Everybody now gets the new screen: the office stays calm and clear, with a few big buttons at the bottom, and pictures stand in for a lot of the text. The People list shows each person's mood as a little face on their portrait, and the Team figure at the top turns flat as soon as anyone is slowing down or burnt out. A phone held upright gets one bar at the top, with everything that costs money or signals danger still on show. The old screen and its switch in Settings are gone, and anyone who was on it gets the new one with their other settings kept.",
+        "body": "Everybody now gets the new screen: the office stays calm and clear, with a few big buttons at the bottom, and pictures stand in for a lot of the text. The People list shows each person's mood as a little face on their portrait, and the face beside Team at the top goes flat as soon as anyone is slowing down or burnt out. A phone held upright gets one bar at the top, with everything that costs money or signals danger still on show. The old screen and its switch in Settings are gone, and anyone who was on it gets the new one with their other settings kept.",
         "refs": [
           "#2950",
           "#3046",
@@ -29,7 +29,7 @@
       {
         "area": "Interface",
         "title": "Products show what they earn, and you pick new ones by picture",
-        "body": "The Products menu opens on your products with what each brings in a week, and a new product is built by choosing pictures for the kind of app, approach, model, size and team. A phone has a Numbers key that opens Brand, Know-how, Income, Team, Fame and the market trend, with every temporary effect and every payment still to come. A launch without a card of its own leaves a note under the time keys, and cards come for the first product, the first in each category, a score of 9 or more or under 5, and a boxed product waiting for its first order. Each product's owner is now the highest-level person on the team that shipped it, and owning changes no numbers. Every review outlet has its own picture, the early-era papers included.",
+        "body": "The Products menu opens on your products with what each brings in a week, and a new product is built by choosing pictures for the kind of app, approach, model, size and team. On an upright phone, press the bar at the top to see Brand, Know-how, Income, Team, Fame and the market trend, with every temporary effect and every payment still to come. A launch without a card of its own leaves a note under the time keys, and cards come for the first product, the first in each category, a score of 9 or more or under 5, and a boxed product waiting for its first order. Each product's owner is now the highest-level person on the team that shipped it, and owning changes no numbers. Every review outlet has its own picture, the early-era papers included.",
         "refs": [
           "#3031",
           "#3019",
@@ -110,7 +110,7 @@
       {
         "area": "Office",
         "title": "An office fridge, and furniture that puts itself together",
-        "body": "The Office Fridge costs $1,200 once, one per office, takes one tile with a free one in front, and makes Crunch Mode's extra tiredness a third lower for the whole company; without Crunch Mode it only looks good. People pull the door open, stare in for about six seconds and settle for a carton of juice, and about one visit in seven their lunch is gone with a colleague's note in its place, while the door sign, PLEASE LABEL YOUR FOOD, grows a changelog in Yak. The door gives a short dry sound, and a low hum sounds while it stands open. The rest of the furniture now puts itself together when bought or upgraded: the espresso machine, trophy case, operations center, plants, library nook, arcade, server racks, water cooler, disk duplicator, retail display, standing desk, boombox and both wall pieces. That part is for the eyes only and changes no numbers.",
+        "body": "The Office Fridge costs $1,200 once, one per office, takes one tile with a free one in front, and makes Crunch Mode's extra tiredness a third lower for the whole company; without Crunch Mode it only looks good. People pull the door open, stare in for about six seconds and settle for a carton of juice, and about one visit in seven their lunch is gone with a colleague's note in its place, while the door sign, PLEASE LABEL YOUR FOOD, grows a changelog in Yak. The door gives a short dry sound, and a low hum sounds while it stands open. Most of the other furniture now puts itself together when bought or upgraded: the espresso machine, trophy case, operations center, plants, library nook, arcade, server racks, water cooler, disk duplicator, retail display, standing desk, boombox and the whiteboard and monitoring walls. That part is for the eyes only and changes no numbers.",
         "refs": [
           "#3045",
           "#2973",
@@ -151,7 +151,7 @@
       {
         "area": "People",
         "title": "The office misses people who leave",
-        "body": "When somebody leaves burnt out, the colleagues nearest turn to watch them go, worried and then sad. Somebody who leaves a desk now leaves a rubber duck, a cactus or a snow globe on it for 26 weeks, even after somebody new sits there. When you or the consultants let somebody go, a colleague writes about them in #general the week after. No number in the game changes.",
+        "body": "When somebody leaves burnt out, the colleagues nearest turn to watch them go, worried and then sad. Any of your staff who leaves a desk now leaves a rubber duck, a cactus or a snow globe on it for 26 weeks, even after somebody new sits there. When you or the consultants let somebody go, a colleague writes about them in #general the week after. No number in the game changes.",
         "refs": [
           "#2968",
           "#3141",
