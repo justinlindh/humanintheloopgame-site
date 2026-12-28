@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-25",
-    "headline": "Every launch brings its own campaign and a sign in the office, and the party carts now roll in round the furniture",
+    "headline": "Every launch brings its own campaign, launch cards show what a release did, and party carts roll in round the furniture",
     "items": [
       {
         "area": "Company",
@@ -16,14 +16,14 @@
         ],
         "media": [
           {
+            "src": "media/2026-12-25/who-for.webp",
+            "kind": "image",
+            "caption": "New Product: who it is for, what they ask, and the price."
+          },
+          {
             "src": "media/2026-12-25/3174-desk-crop.webp",
             "kind": "image",
             "caption": "Marketing tab: every launch runs its own campaign, with weeks left."
-          },
-          {
-            "src": "media/2026-12-25/3174-reliability-crop.webp",
-            "kind": "image",
-            "caption": "Companies love it: all three met, so the booth runs again free."
           },
           {
             "src": "media/2026-12-25/3174-half-strength-crop.webp",
@@ -34,10 +34,9 @@
       },
       {
         "area": "Company",
-        "title": "Launches get a sign, and cards show what a release did",
-        "body": "Every launch now puts a sign up in the office with the product's score and its one reason, and a new product's hangs over the cheering crowd. Gold means 8 or better, white 5 or better, and grey below that. An update's sign is smaller and shows the score before it, like 'Hireo v5: 5.1, down from 6.0'. Launch cards and a product's page show the four stats (features, polish, reliability, new ideas), and an update leaves a note under the speed keys instead of a card, which grows to fit its words and opens the product's page when pressed. A card opens as the launch lands. If a launch campaign finds the brand already at 90 or more, its report says so instead of 'It brought no brand.'",
+        "title": "Launch cards show what a release did",
+        "body": "A launch card and a product's page now show the release's four stats: features, polish, reliability and new ideas. An update leaves a note instead of a card, with the score before and after and the biggest movers, and pressing it opens the product's page. A launch card that can't open near its launch week becomes the same kind of note, and the note grows to fit its words. If a launch campaign finds the brand already at 90 or more and adds none, its report says the brand was already full instead of 'It brought no brand.'",
         "refs": [
-          "#3186",
           "#3210",
           "#3219",
           "#3248",
@@ -54,7 +53,7 @@
       {
         "area": "People",
         "title": "The People menu says what one more person would bring",
-        "body": "Each job in the People menu now says what it does, how many are on it, and what one more person would bring right now, like '1 more: +12 customers a week' or '+3% covered'. Once a job has enough people it says 'More won't help', and a job with no work yet shows nothing. Idle people come first, with up to three jobs they could take and what each would change. Compare, on anything but a phone, sets everyone side by side, and the same line appears on job suggestions, the staff page, the people picker and the Marketing panel.",
+        "body": "Each job in the People menu now says what it does, how many are on it, and what one more person would bring right now, like '1 more: +12 customers a week' or '+3% covered'. Once a job has enough people it says 'More won't help', and a job with no work yet shows nothing. The same line shows on job suggestions, the staff page, the people picker and the Marketing panel.",
         "refs": [
           "#3202",
           "#3214"
@@ -92,16 +91,35 @@
           "#3272",
           "#3276",
           "#3282"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-25/3282-printer-smash.webp",
+            "kind": "image",
+            "caption": "The camera goes down to the floor for the printer smash."
+          },
+          {
+            "src": "media/2026-12-25/3272-sev1.webp",
+            "kind": "image",
+            "caption": "The first SEV1, filmed from behind a desk."
+          }
         ]
       },
       {
         "area": "Moments",
         "title": "Waffle and music carts roll in round the room",
-        "body": "The waffle cart and the music night's speaker cart now roll in round the furniture and the people instead of through them, and everyone walks round them to their places. Where no way in is clear, the cart appears in its place. A party at night used to leave the whole office bright while the banner said the lights were down, and now the room goes dark round the cart at any hour. Music night and the lockdown had the same fault, and both are fixed.",
+        "body": "The waffle cart and the music night's speaker cart now roll in round the furniture and the people instead of through them, and everyone walks round them to their places. Where no way in is clear, the cart appears in its place. A Waffle Party at night used to leave the whole office bright while the banner said the lights were down, and now the room goes dark round the cart at any hour. Music night and the lockdown had the same fault, and both are fixed.",
         "refs": [
           "#3179",
           "#3187",
           "#3215"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-25/waffle-cart.webp",
+            "kind": "image",
+            "caption": "The waffle cart, parked, with the office dark around it."
+          }
         ]
       },
       {
@@ -110,12 +128,19 @@
         "body": "From behind, the big screens of a Monitoring Wall or a Network Operations Center used to vanish, leaving only the desk. They now show in every view, with a proper back, and turn see-through while they hide somebody. The Network Operations Center's upper two levels keep their screens up in all four views.",
         "refs": [
           "#3181"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-25/3181-wall-back.webp",
+            "kind": "image",
+            "caption": "A Monitoring Wall from behind, with a proper back."
+          }
         ]
       },
       {
         "area": "Fixes",
         "title": "Smaller fixes",
-        "body": "A decision card says each choice's effect once, and project cards sit beside an open panel instead of over the top bar. A 'Goal complete' or 'New' notice opens its page on top of an open card. The new product form stays in view on the smallest sideways phones, and a tip steps aside while a scene's banner is up, so a scene's Skip covers no button or name. On phones and small windows, news lines wait out a scene's Skip. On a phone, pressing a name in the full-screen chat closes the chat and opens that person's panel, with the camera bringing them into view. On an upright tablet the outage card stands clear of the needs list, and on an upright phone a worn-out person's page stops short of the top so they stay in sight. Someone at an outage no longer stands behind a colleague's chair, so they can get up for a standup.",
+        "body": "A decision card says each choice's effect once, and project cards sit beside an open panel instead of over the top bar. A 'Goal complete' or 'New' notice opens its page on top of an open card. The new product form stays in view on the smallest sideways phones, and a tip steps aside while a scene's banner is up. A scene's Skip now covers no button or name. On phones and small windows, news lines wait out a scene's Skip. On a phone, pressing a name in the full-screen chat closes the chat and opens that person's panel, with the camera bringing them into view. On an upright tablet the outage card stands clear of the needs list, and on an upright phone a worn-out person's page stops short of the top so they stay in sight. Someone at an outage no longer stands behind a colleague's chair, so they can get up for a standup.",
         "refs": [
           "#3206",
           "#3218",
