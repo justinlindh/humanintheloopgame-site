@@ -6,7 +6,7 @@
       {
         "area": "Company",
         "title": "Every launch brings its own campaign",
-        "body": "New Product asks who a product is for: everybody, fans or companies. Each audience asks three things of it: a kind of app, an approach, and a strength in the work (Polish, new ideas or Reliability). The more of the three a product meets, the bigger its launch campaign and the better it sells. The campaign runs by itself at launch for a week of income (at least $5,000, priced when building starts), under the period's name, such as Banner Ads for everybody in the dot-com years. Every update repeats a small one for free, a product launched with no cash goes without its campaign, and only the three big fame campaigns (The Documentary, The Big Game Ad and Stadium Naming Rights, which arrive with Consolidation) are left to buy.",
+        "body": "New Product asks who a product is for: everybody, fans or companies. Each audience asks three things of it: a kind of app, an approach, and a strength in the work (Polish, new ideas or Reliability). The more of the three a product meets, the bigger its launch campaign and the better it sells. The campaign runs by itself at launch for a week of income (at least $5,000, priced when building starts), under the period's name, such as Banner Ads for everybody in the dot-com years. Every update repeats a small one for free, a product launched without the cash for it goes without its campaign, and only the three big fame campaigns (The Documentary, The Big Game Ad and Stadium Naming Rights, which arrive with Consolidation) are left to buy.",
         "refs": [
           "#3174",
           "#3177",
@@ -69,7 +69,7 @@
       {
         "area": "Interface",
         "title": "The end year is on screen",
-        "body": "The start screen, the date at the top of the screen and the goals list now all say which year the story ends, like 'It ends in 2039'. The year picker gives the year too. Pointing at or tapping the date tells you how many years are left, and the ten-year notice names the year as well.",
+        "body": "The start screen and the goals list now say which year the story ends, like 'It ends in 2039', and so does the date at the top when you point at it or tap it, with how many years are left. The year picker gives the year too, and the ten-year notice names the year as well.",
         "refs": [
           "#3220"
         ],
