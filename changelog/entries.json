@@ -1,12 +1,12 @@
 [
   {
     "date": "2026-12-28",
-    "headline": "Pets stop walking into people, failing products say why, and the next product can start with the same crew",
+    "headline": "The next product can start with the same crew, pets stop walking into people, and your company's color shows up in the office",
     "items": [
       {
         "area": "Company",
         "title": "The next product can start with the same crew",
-        "body": "After a launch, the card's main button is 'New product with the same team', which opens New Product with whoever shipped it already picked, or 'New product' when nobody is free. A team that has just shipped isn't listed as idle for its first few weeks. Starting an update, rewrite, migration or research on something that already exists now opens a short 'Who works on it' window first: everyone who shipped the product and is free comes picked, topped up to three with free engineers and designers, and the window says who leaves which job. Nothing starts until you press the button, and closing changes nothing.",
+        "body": "After a launch, the card's main button is 'New product with the same team', which opens New Product with whoever shipped it already picked, or 'New product' when nobody is free. A team that has just shipped isn't listed as idle for its first few weeks. Starting an update, a migration or an internal tool now opens a short 'Who works on it' window first: everyone who shipped the product and is free comes picked, topped up to three with free engineers and designers, and the window says who leaves which job. Nothing starts until you press the button, and closing changes nothing.",
         "refs": [
           "#3411",
           "#3412",
@@ -16,7 +16,7 @@
           {
             "src": "media/2026-12-28/3411-row-desktop-crop.webp",
             "kind": "image",
-            "caption": "Bilal is free, with a button for a new product together"
+            "caption": "Bilal is free, with a button for a new product with that team"
           },
           {
             "src": "media/2026-12-28/3419-xc.webp",
@@ -27,8 +27,8 @@
       },
       {
         "area": "Company",
-        "title": "A failing product says why, and what would fix it",
-        "body": "A failing product's row now says 'See why' and opens the product's own page. It shows the customers it is losing or gaining each week, how often it is broken, what it brings in a week, and who could help with maintenance or support, with what sending each of them costs. Below that are the causes, biggest first, each with its fix beside it and a price such as 'costs up to $13K a month'. A cause that would cost more than the product earns in a month says it could cost that 'once sales settle', and where two costs overlap, a line says so because they don't add up. An update's note now leads with the score change and its reason, and points changes show in plain ink, with only a lower score in red.",
+        "title": "An update's note leads with its score",
+        "body": "The note after an update now shows the score before and after and the reason, like 'Reviewers expect more by now', where it used to list points lost, like 'Features -31'. Only a lower score is red, and changes in points are plain ink. On a product's page, a cost bigger than what an online product earns in a month now reads 'could cost up to $15K a month once sales settle'.",
         "refs": [
           "#3373"
         ],
@@ -41,7 +41,7 @@
           {
             "src": "media/2026-12-28/3373-up-page-desktop.webp",
             "kind": "image",
-            "caption": "Chartwise's page shows lost customers, what's costing it, and fixes"
+            "caption": "Costs now say when they would apply"
           },
           {
             "src": "media/2026-12-28/3373-rise-crop.webp",
@@ -53,7 +53,7 @@
       {
         "area": "People",
         "title": "Hire lists every candidate",
-        "body": "Staff > Hire lists every candidate from the start, and 'N more people' is gone. The first candidate's card is open, the rest are rows, and the people who can take the job come first. Tapping a row opens that person's card where the row was, and the list scrolls so your place stays put. While someone can be hired for a desk, its chair carries a small + that grows into 'Hire for this desk' on hover, and a tap opens the list for that desk.",
+        "body": "Staff > Hire lists every candidate from the start, and 'N more people' is gone. The first candidate's card is open, the rest are rows, and when you open Hire for a job, the people who can take it come first. Tapping a row opens that person's card where the row was, and the list scrolls so your place stays put.",
         "refs": [
           "#3343"
         ],
@@ -95,14 +95,14 @@
           {
             "src": "media/2026-12-28/3345-motto-yak-desktop.webp",
             "kind": "image",
-            "caption": "Yak chats quoting your motto, replies and all"
+            "caption": "A motto joke in Yak, replies and all"
           }
         ]
       },
       {
         "area": "Interface",
         "title": "Systems show up before they open",
-        "body": "Systems that aren't open yet show where they will live, gray with a lock and one line on how to open them: Marketing and Ops as tabs of Products, Internal tools as a tab of Build, Standups as a tab of Company, and career paths at the foot of a person's page. Pressing a locked tab shows only that line. When a system opens, a 'New' note comes up with a picture, one sentence on what it does for you, and a 'Show me' button that goes to the exact place. It stays until you press one of the two, even after a reload, and it never stops the clock. Every project still in the works also gets a row under the speed keys with a meter and roughly how many weeks are left, and a launch says 'Shipped!'",
+        "body": "Systems that aren't open yet show where they will live, gray with a lock and one line on how to open them: Marketing and Ops as tabs of Products, Internal tools as a tab of Build, Standups as a tab of Company, and career paths at the foot of a person's page. Pressing a locked tab shows only that line. When a system opens, a 'New' note comes up with a picture, one sentence on what it does for you, and a 'Show me' button that goes to the exact place. It stays until you press 'Show me' or close it, even after a reload, and it never stops the clock. Internal tools, migrations and other running projects now get a row under the speed keys too, like products, and a finished one says what it gave.",
         "refs": [
           "#3375",
           "#3356",
@@ -126,8 +126,16 @@
           {
             "src": "media/2026-12-28/3341-mark-end-short-desktop.webp",
             "kind": "image",
-            "caption": "Your end-of-run picture, topped with your colour and initial"
+            "caption": "Your end-of-run picture, topped with your color and initial"
           }
+        ]
+      },
+      {
+        "area": "Office",
+        "title": "The nap pod's second level is a bed",
+        "body": "The nap pod's second level is a bed in its own corner. It used to be a couch with a blanket. Now it's a low wooden bed with a duvet, slippers, an alarm clock, and a short night-blue curtain whose moon glows brighter after dark. It works as before.",
+        "refs": [
+          "#3420"
         ]
       },
       {
