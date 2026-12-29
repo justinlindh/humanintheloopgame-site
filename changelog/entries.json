@@ -1,5 +1,164 @@
 [
   {
+    "date": "2026-12-28",
+    "headline": "The next product can start with the same crew, pets stop walking into people, and your company's color shows up in the office",
+    "items": [
+      {
+        "area": "Company",
+        "title": "The next product can start with the same crew",
+        "body": "After a launch, the card's main button is 'New product with the same team', which opens New Product with whoever shipped it already picked, or 'New product' when nobody is free. A team that has just shipped isn't listed as idle for its first few weeks. Starting an update, a migration or an internal tool now opens a short 'Who works on it' window first: everyone who shipped the product and is free comes picked, topped up to three with free engineers and designers, and the window says who leaves which job. Nothing starts until you press the button, and closing changes nothing.",
+        "refs": [
+          "#3411",
+          "#3412",
+          "#3419"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-28/3411-row-desktop-crop.webp",
+            "kind": "image",
+            "caption": "Bilal is free, with a button for a new product with that team"
+          },
+          {
+            "src": "media/2026-12-28/3419-xc.webp",
+            "kind": "image",
+            "caption": "Pick who works on v2 and see who leaves which job"
+          }
+        ]
+      },
+      {
+        "area": "Company",
+        "title": "An update's note leads with its score",
+        "body": "The note after an update now shows the score before and after and the reason, like 'Reviewers expect more by now', where it used to list points lost, like 'Features -31'. Only a lower score is red, and changes in points are plain ink. On a product's page, a cost bigger than what an online product earns in a month now reads 'could cost up to $15K a month once sales settle'.",
+        "refs": [
+          "#3373"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-28/3373-note-crop.webp",
+            "kind": "image",
+            "caption": "Chartwise v2 drops to 8.0: reviewers expect more by now"
+          },
+          {
+            "src": "media/2026-12-28/3373-up-page-desktop.webp",
+            "kind": "image",
+            "caption": "Costs now say when they would apply"
+          },
+          {
+            "src": "media/2026-12-28/3373-rise-crop.webp",
+            "kind": "image",
+            "caption": "Chartwise v2 climbs from 4.8 to 6.1 with better work"
+          }
+        ]
+      },
+      {
+        "area": "People",
+        "title": "Hire lists every candidate",
+        "body": "Staff > Hire lists every candidate from the start, and 'N more people' is gone. The first candidate's card is open, the rest are rows, and when you open Hire for a job, the people who can take it come first. Tapping a row opens that person's card where the row was, and the list scrolls so your place stays put.",
+        "refs": [
+          "#3343"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-28/3343-hire-desktop-full.webp",
+            "kind": "image",
+            "caption": "Hire lists everyone, with the first candidate's card open"
+          },
+          {
+            "src": "media/2026-12-28/3343-hire-small-tapped.webp",
+            "kind": "image",
+            "caption": "Tap a candidate and their card opens right there"
+          }
+        ]
+      },
+      {
+        "area": "People",
+        "title": "Pets stop beside people instead of in them",
+        "body": "A visiting dog now stops 1 to 1.2 m from the person it visits, and a cat 0.8 to 1.1 m, on the side the camera can see, facing them with its nose just short of them. Before, the dog's head went into the person. When there's no room, the dog goes to somebody else and the cat does something else. People now walk round a pet that has settled on the floor, a pet lying where someone is going gets up, and when a dog and a cat lie side by side, one way round both is found.",
+        "refs": [
+          "#3350",
+          "#3365",
+          "#3372",
+          "#3398"
+        ]
+      },
+      {
+        "area": "Yak",
+        "title": "Conversations finish, and your motto gets quoted",
+        "body": "Once a Yak conversation shows its first line, its replies follow at reading speed, ahead of new conversations, and each ordinary line pushes the next conversation back, so new ones start less often. The motto jokes take the next turn rather than waiting behind the chats that never start. Now and then somebody quotes the motto you picked on 'Your company': a new hire is told everything else is in the docs, a customer gets it instead of an answer during an outage, and after years someone asks who wrote it ('Me. It took about four seconds.'). Each joke comes once per company, at least a year apart and never in the first 12 weeks. A company with no motto gets none, and the moving-box joke only comes after a real move, not after an HQ extension.",
+        "refs": [
+          "#3345",
+          "#3353",
+          "#3361",
+          "#3371"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-28/3345-motto-yak-desktop.webp",
+            "kind": "image",
+            "caption": "A motto joke in Yak, replies and all"
+          }
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "Systems show up before they open",
+        "body": "Systems that aren't open yet show where they will live, gray with a lock and one line on how to open them: Marketing and Ops as tabs of Products, Internal tools as a tab of Build, Standups as a tab of Company, and career paths at the foot of a person's page. Pressing a locked tab shows only that line. When a system opens, a 'New' note comes up with a picture, one sentence on what it does for you, and a 'Show me' button that goes to the exact place. It stays until you press 'Show me' or close it, even after a reload, and it never stops the clock. Internal tools, migrations and other running projects now get a row under the speed keys too, like products, and a finished one says what it gave.",
+        "refs": [
+          "#3375",
+          "#3356",
+          "#3366"
+        ]
+      },
+      {
+        "area": "Company",
+        "title": "Your company's color and motto show up in the office",
+        "body": "The name, logo color and motto you pick under 'Color and more' on Your company now show in the game. The office has a sign with your name in your color and the motto under it: painted boards in the garage, an enamel plate on the Office Floor, and lit letters in HQ, hung on two walls so one shows from every view. Launch cards and the picture at the end of a run take your color across the top band, with the initial on a light tile. About a third of the engineers, designers and support staff you hire wear a plain shirt in your color, and some staff drink from a mug in it. Hosting the alumni reunion hangs the big old pre-rebrand sign with your name sized to fit, in your logo color. None of this changes any numbers.",
+        "refs": [
+          "#3341",
+          "#3364"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-28/3341-mark-launch-long-desktop.webp",
+            "kind": "image",
+            "caption": "Northwind's launch card wears purple, with its initial up top"
+          },
+          {
+            "src": "media/2026-12-28/3341-mark-end-short-desktop.webp",
+            "kind": "image",
+            "caption": "Your end-of-run picture, topped with your color and initial"
+          }
+        ]
+      },
+      {
+        "area": "Office",
+        "title": "The nap pod's second level is a bed",
+        "body": "The nap pod's second level is a bed in its own corner. It used to be a couch with a blanket. Now it's a low wooden bed with a duvet, slippers, an alarm clock, and a short night-blue curtain whose moon glows brighter after dark. It works as before.",
+        "refs": [
+          "#3420"
+        ]
+      },
+      {
+        "area": "Fixes",
+        "title": "Smaller fixes",
+        "body": "A 'Show me' on a news line now works while a letter, question or era card waits, and it reads 'Opens next' until that is answered. A tap on an incident notice opens the live incident card while the outage runs, and the 'more' cue shows only on notices that are actually cut off. A finger already down when a card opens can't answer it. The chat is on screen from week one, and the small chat gets one sales line for a deal worth 2% of a month's revenue or the biggest so far. The 'What's new' card names the day when its changes are older than the release. At an outage on the Office Floor the people named gather round a desk instead of working alone, the printer smash keeps the whole printer in frame on an upright phone, and pausing stops the cars, walkers, birds and water outside. Question hints say what each answer does, once, and asks and launch buttons fit on a phone.",
+        "refs": [
+          "#3320",
+          "#3432",
+          "#3382",
+          "#3348",
+          "#3415",
+          "#3381",
+          "#3322",
+          "#3326",
+          "#3362",
+          "#3360",
+          "#3374"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "headline": "Every launch brings its own campaign, launch cards show what a release did, and party carts roll in round the furniture",
     "items": [
