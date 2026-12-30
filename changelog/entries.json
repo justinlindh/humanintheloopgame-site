@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-29",
+    "headline": "Pickers show what each person would add, the crew window keeps maintenance covered, and the office move camera follows the new office down",
+    "items": [
+      {
+        "area": "Company",
+        "title": "The crew window keeps maintenance covered",
+        "body": "Starting v2 when nobody from the team that shipped it is free now opens the Who works on it window, instead of starting the next version without asking. The suggested crew keeps maintenance covered where it can: everyone with nothing to do who shipped the product, then up to three others with nothing to do, then people on their usual job if maintenance holds without them. If one more has to come off maintenance, the window picks whoever costs it least until the work ships. Where maintenance would run short, the window says how much stays covered and what that does to your products, like how often a named online product will break. Where maintenance was already short, it says so. Nothing starts until the window's button is pressed, and Back returns to the card.",
+        "refs": [
+          "#3437",
+          "#3440",
+          "#3441",
+          "#3446"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-29/3440-crop.webp",
+            "kind": "image",
+            "caption": "The crew window suggests who to move before starting v2."
+          },
+          {
+            "src": "media/2026-12-29/3446-crew-both-320x568t.webp",
+            "kind": "image",
+            "caption": "A warning shows how often Inboxly breaks without maintenance."
+          }
+        ]
+      },
+      {
+        "area": "Company",
+        "title": "Who is it for shows what each audience likes",
+        "body": "On New Product's Who is it for? step, each kind of app and approach tile now carries small pictures of the audiences that like it, with a key over the group, and the picked audience is ringed. Some wording is clearer everywhere it appears: 'App for work' replaces 'Serious app', and 'Only one of its kind you sell' replaces 'First of its kind'. A kind that is neither an everyday app nor one for work gets a line under the audience tiles saying so.",
+        "refs": [
+          "#3439"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-29/3439-boxed-tile-320.webp",
+            "kind": "image",
+            "caption": "Each tile shows who likes it, with your audience ringed."
+          }
+        ]
+      },
+      {
+        "area": "People",
+        "title": "Pickers show what each person would add",
+        "body": "Every list where you pick people for a project now shows what each person would add to it: up to two parts, strongest first, each with its launch card icon and one to three dots for Features, Reliability, Polish or New ideas. That covers Build's team step, Add people, + Add person on a project, Who works on it, Staff up and squad members. A salesperson shows 'Hardly helps here', since they add under a fifth of what an ordinary engineer at their level would. Everybody else shows at least one dot, however strong their colleagues are.",
+        "refs": [
+          "#3436"
+        ]
+      },
+      {
+        "area": "Interface",
+        "title": "The small chat gives way to the needs list on desktop",
+        "body": "On a desktop the small chat no longer covers a row of the needs list. Its older lines go first, then the mascot over its box, only as far as the list needs. The newest line and any line waiting on an answer stay. The list can also use the room the chat leaves, instead of a fixed reserve. In a small window, an opened list now ends above an open question too.",
+        "refs": [
+          "#3445"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-29/3445-after-1440.webp",
+            "kind": "image",
+            "caption": "The small chat shrinks so the whole needs list shows."
+          }
+        ]
+      },
+      {
+        "area": "Moments",
+        "title": "The office move's close-up follows the new office down",
+        "body": "In the close-up of an office move, the camera now looks up as the new office comes down and follows it to the floor, so the 'THIS SIDE DOWN' stencil on the packing crate can be read. It used to catch only a corner of the crate for about half a second. The camera also stops far enough from the desks to show the whole group, where it used to stop 3.2 m from the middle of the desks whatever was near somebody's head, so a back could fill the picture.",
+        "refs": [
+          "#3435"
+        ]
+      },
+      {
+        "area": "Fixes",
+        "title": "Smaller fixes",
+        "body": "Reasons and hints name only what you can do yet. New Product says 'Pick at least one person' until engineering automation can be turned on, then adds ', or turn on engineering automation', whose last two words open Automation. The Sabbatical card says what it waits for, and its button is greyed until that policy is open. The company sheet leaves campaigns out of Fame until Marketing is open. On the page of someone who is already a senior, the career paths lock now reads 'Unlocks when a teammate grows into a senior'.",
+        "refs": [
+          "#3434",
+          "#3444"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-29/3434-chatgbt-phone.webp",
+            "kind": "image",
+            "caption": "New Product simply asks you to pick at least one person."
+          },
+          {
+            "src": "media/2026-12-29/3444-career-phone-full.webp",
+            "kind": "image",
+            "caption": "A senior's page says career paths wait for a teammate."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "headline": "The next product can start with the same crew, pets stop walking into people, and your company's color shows up in the office",
     "items": [
