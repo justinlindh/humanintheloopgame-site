@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-31",
+    "headline": "Big trainings switch on: up to four people leave together and come back in one scene, and risky security answers now say their odds",
+    "items": [
+      {
+        "area": "People",
+        "title": "Big trainings send up to four people away together",
+        "body": "The Training tab on People opens at five people, and below that it shows as locked. Up to three big trainings are on offer, with a new set every half year, and you can start one of them. You pick up to four people, never more than a third of the company, and the screen shows the price, the 4 to 10 weeks away and every project or job that would slip. Their desks stay empty with an away sign until they return to the job they had. Learning at work is a company setting (None, A little, Regular or A lot) that takes a share of everybody's work and raises their skill and XP.",
+        "refs": [
+          "#3485",
+          "#3489"
+        ]
+      },
+      {
+        "area": "Moments",
+        "title": "A group's trip away and return is filmed",
+        "body": "The people who go meet in the open, set their bags down, wave together and leave one after another, with the clock running and no close-up. When they come back, one at a time in graduate's caps, each takes something out of their bag: a parcel from Shipping school, a palette from Design school, a lit lantern from Reliability camp, a light bulb from the Idea lab, the Masterclass book or a globe from the Grand tour. Their numbers count up on a card, one column each, the biggest news last, and then the caps go up together. It runs about 7.5 seconds for two people and 9.5 for four, and with camera scenes off it plays from above in 4 seconds.",
+        "refs": [
+          "#3463"
+        ]
+      },
+      {
+        "area": "Moments",
+        "title": "Solo returns stop hiding behind pillars",
+        "body": "Someone back alone from a conference or a training walks to a clear spot, puts a travel bag down, waves at the camera and returns in a graduate's cap. Their gains go up one at a time on a card, and a breakthrough or product idea follows. The scene runs about 8.6 seconds for a first, a breakthrough, a new legend or the company's first senior, and about 5.5 otherwise. A pillar no longer fills half the picture, and tall hair no longer pokes out through the cap.",
+        "refs": [
+          "#3503"
+        ]
+      },
+      {
+        "area": "Sound",
+        "title": "Training has its own sounds",
+        "body": "A two-note greeting plays when they walk back in, and the music drops away under a held note. Each stat that moves gets a wooden knock, a little higher each time with the biggest lowest, and one that doesn't move gets a soft dry tap. A breakthrough has a rising phrase, a product idea a lamp click and a ping. When two or more come back together, a party popper goes off as the caps go up and each of them whoops in their own voice.",
+        "refs": [
+          "#3485"
+        ]
+      },
+      {
+        "area": "People",
+        "title": "Sales and marketing staff lift what products earn",
+        "body": "Each job leans on one skill: Craft in support, Building in sales, Ideas in marketing, and Rigor in security and in checking the agents. Good salespeople raise what every product earns a little, and good marketers make every product more appealing and its campaign worth more to the brand. A campaign with nobody on marketing brings less. Learning at work, the Library Nook, the water cooler, a proper postmortem and The Big Refactor all give experience toward the next level.",
+        "refs": [
+          "#3485"
+        ]
+      },
+      {
+        "area": "Decisions",
+        "title": "Risky security answers say their odds",
+        "body": "Credential stuffing's Patch it quietly now reads as a 40% chance of brand -6, otherwise nothing. Supply chain's Remove it and move on is a 50% chance of brand -5 and 3 tech debt, and data exfiltration's Say nothing is a 50% chance of losing $30,000 and 12 brand. After an attack that needs a decision, attacks of every kind stay at SEV3 or milder for a year. They still cost cash and brand, but they raise no decision of their own.",
+        "refs": [
+          "#3498"
+        ],
+        "media": [
+          {
+            "src": "media/2026-12-31/3498-stolen-data-crop.webp",
+            "kind": "image",
+            "caption": "Say nothing now warns it comes out half the time."
+          }
+        ]
+      },
+      {
+        "area": "Fixes",
+        "title": "Smaller fixes",
+        "body": "Where an attack answer's hint already gives the odds, the extra 'may fall' or 'hard to say' label is gone. The maintenance note says 'by the time this ships' instead of 'by then'. A launch in the row under the speed keys reads Shipped!, and other finished work says what it gave, like 'Done: products wear out 20% slower when maintenance is short'. Build cards no longer cover question cards.",
+        "refs": [
+          "#3504"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "headline": "Pickers show what each person would add, the crew window keeps maintenance covered, and the office move camera follows the new office down",
     "items": [
